@@ -4045,6 +4045,81 @@ export const blogPosts: BlogPost[] = [
     seoDescription:
       "How many bricks for a 4-foot fire pit? A single-brick ring, 6 courses high, takes 134 bricks with 10% waste — see the full math, size table, and safety tips.",
   },
+  {
+    slug: "how-many-calories-to-eat-while-breastfeeding-to-lose-weight",
+    title: "How Many Calories to Eat While Breastfeeding to Lose Weight",
+    excerpt:
+      "A 165-lb, lightly active new mother needs about 2,470-2,520 calories a day to maintain weight while nursing — here's the exact math behind a safe weight-loss target that stays above 1,800.",
+    category: "Health & Fitness",
+    date: "2026-11-30",
+    author: "Smart Kit Now Editorial Team",
+    readingMinutes: 7,
+    intro:
+      "How many calories should you eat while breastfeeding to lose weight? For a typical lightly active new mother — 165 lbs, 5'5\", 30 years old — weight-stable maintenance while exclusively breastfeeding runs about 2,470 to 2,520 calories a day: her non-lactating TDEE of roughly 2,020 calories, plus the 450 to 500 calories NICHD attributes to milk production. A safe 500-calorie deficit for about 1 pound a week of loss then lands at 1,970 to 2,020 calories a day — not the 1,200 to 1,500 calories a standard postpartum diet template suggests, and comfortably above the roughly 1,800-calorie floor the Academy of Nutrition and Dietetics sets to protect milk supply.",
+    sections: [
+      {
+        heading: "How many calories to eat while breastfeeding to lose weight — the exact math",
+        paragraphs: [
+          "Start with the number a standard TDEE calculator gives you — your baseline energy need if you weren't nursing — then build the breastfeeding number on top of it, because that's the only way the math stays accurate. Using the same Mifflin-St Jeor equation behind our BMR calculator, a 30-year-old woman at 165 lbs (74.8 kg) and 5'5\" (165.1 cm) has a BMR of about 1,469 calories a day: 10 × 74.8 + 6.25 × 165.1 − 5 × 30 − 161. Run that through the \"lightly active\" multiplier (1.375, the right setting for most new mothers whose only structured movement is a daily walk with the stroller) and baseline TDEE comes out to 2,020 calories a day — this is what she'd eat to maintain weight if she weren't breastfeeding at all.",
+          "Breastfeeding sits on top of that baseline, but there are two different published numbers for how much, and they answer different questions. NICHD (part of the NIH) puts the full cost of milk production for a weight-stable mother at an extra 450 to 500 calories a day, which added to the 2,020 baseline gives a true weight-stable maintenance of 2,470 to 2,520 calories. The 2020–2025 Dietary Guidelines for Americans use a smaller number — about 330 extra calories a day for the first six months — because that figure already has gradual fat loss baked into it rather than describing a weight-stable mother. Apply a standard 500-calorie daily deficit — the same \"3,500 calories per pound\" rule used across our other calorie calculators, good for roughly 1 pound of loss a week — to the weight-stable 2,470-to-2,520 figure, and the target lands at 1,970 to 2,020 calories a day. Notice that number is close to her non-lactating TDEE, not below it, which is the opposite of what a 1,200-calorie postpartum template implies.",
+        ],
+        bullets: [
+          "BMR (Mifflin-St Jeor): about 1,469 calories/day",
+          "Non-lactating TDEE (lightly active ×1.375): about 2,020 calories/day",
+          "Weight-stable breastfeeding maintenance (+450-500, NICHD): 2,470-2,520 calories/day",
+          "Dietary Guidelines food increment, months 0-6 (+330, gradual loss already built in): about 2,350 calories/day",
+          "Target with a 500-calorie deficit from weight-stable maintenance: 1,970-2,020 calories/day",
+          "Floor (Academy of Nutrition and Dietetics): about 1,800 calories/day",
+        ],
+      },
+      {
+        heading: "Why generic calorie calculators miss the lactation calories",
+        paragraphs: [
+          "Generic calorie and TDEE calculators, including the ones on this site, are built to estimate non-lactating energy needs — they have no field for \"breastfeeding,\" so the 2,020-calorie result they hand a nursing mother is roughly 450 to 500 calories short of her true weight-stable maintenance, before any deficit is applied at all. Skip the manual add-on and a 500-calorie \"weight loss\" deficit calculated from that 2,020-calorie baseline turns into a 950 to 1,000-calorie deficit measured against her real breastfeeding maintenance of 2,470 to 2,520 — nearly double what was intended, and the kind of gap that shows up as low energy, stalled milk supply, or both.",
+          "Here's why the Dietary Guidelines' own number (330 calories, not 450 to 500) is smaller, and it's not a contradiction once you see the arithmetic behind it. The Dietary Guidelines figure is for the first six months, rising to about 400 a day for months seven through twelve as fat stores are used up. Milk production costs the body about 500 calories a day in energy, per the National Academy of Medicine's dietary reference intake work, and roughly 170 of those calories a day are expected to come out of fat reserves laid down during pregnancy, mainly over the first three to six months postpartum. Food only has to cover the remaining 500 − 170 = 330 calories, which is exactly the Dietary Guidelines figure — it's a number that already includes a planned, gradual drawdown of pregnancy fat, not a weight-stable target. That's also why some weight loss happens during exclusive breastfeeding even without deliberate dieting: the fat-store subsidy is doing work in the background.",
+        ],
+      },
+      {
+        heading: "The 1,800-calorie floor — and why a 1,500-calorie template falls short",
+        paragraphs: [
+          "There's also a firm floor: the Academy of Nutrition and Dietetics advises against going below about 1,800 calories a day while breastfeeding, since milk volume and micronutrient intake — particularly iodine, choline, and DHA — can suffer under that line. A 500-calorie deficit from this mother's true maintenance lands her at 1,970 to 2,020 calories, which sits 170 to 220 calories above that floor; a healthy margin.",
+          "Compare that with a standard 1,200 to 1,500-calorie diet template, the kind handed out for generic postpartum weight loss with no lactation adjustment: 1,500 calories is already 300 below the 1,800 floor and roughly 995 below her actual breastfeeding maintenance of about 2,495 — a deficit nearly twice the recommended size, built entirely from skipping the lactation math. That gap is exactly what a calculator catches and a flat number pulled from a generic article doesn't.",
+        ],
+      },
+      {
+        heading: "How to calculate your own breastfeeding calorie target",
+        paragraphs: [
+          "Run your current (not pre-pregnancy) weight, height, and age through a BMR calculator, apply a TDEE calculator's activity multiplier — sedentary or lightly active covers most of the newborn stage, since round-the-clock baby care isn't the kind of structured exercise those multipliers measure — then add 450 to 500 calories a day if you're exclusively breastfeeding. The add-on tracks milk volume, not a fixed number: it holds steady through exclusive breastfeeding and shrinks as solids replace a growing share of feeds, so recheck it against your actual nursing pattern rather than assuming a number from this article. From that true maintenance figure, subtract 250 to 500 calories for a gradual 0.5 to 1-pound-a-week loss, and stop if the result falls below about 1,800 calories — that's the signal to shrink the deficit, not push through it.",
+          "Recheck the math every two to four weeks, since both your weight and your milk demand shift fast in the first year, and a maintenance number calculated at six weeks postpartum won't hold at six months. Most lactation and nutrition guidance also recommends waiting until milk supply is established — typically six to eight weeks postpartum — before starting any intentional deficit at all. And treat every number here as a starting estimate: talk to your doctor or a lactation consultant before sustaining a deficit, especially if weight loss exceeds about 1 pound a week, stalls entirely, or milk supply drops after a change in intake.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How many extra calories do you need while breastfeeding?",
+        answer:
+          "NICHD puts the full cost of milk production at about 450 to 500 extra calories a day on top of your non-lactating TDEE, for a mother who wants to stay weight-stable. The Dietary Guidelines for Americans use a smaller official figure — about 330 extra calories a day for the first six months, rising to about 400 in months seven through twelve — because that number already assumes roughly 170 of those calories a day come from fat stores built up during pregnancy, producing gradual weight loss on its own.",
+      },
+      {
+        question: "What's the lowest safe calorie intake while breastfeeding and trying to lose weight?",
+        answer:
+          "The Academy of Nutrition and Dietetics advises against going below about 1,800 calories a day while breastfeeding, since lower intakes risk reduced milk volume and shortfalls in nutrients like iodine, choline, and DHA. A standard 500-calorie deficit from true weight-stable breastfeeding maintenance lands at 1,970 to 2,020 calories for a typical lightly active mother — safely above the floor, unlike a standard 1,200 to 1,500-calorie diet template with no lactation adjustment.",
+      },
+      {
+        question: "How fast is it safe to lose weight while breastfeeding?",
+        answer:
+          "About 1 pound a week from a 500-calorie daily deficit, using the standard 3,500-calories-per-pound rule — but that deficit needs to come off your true weight-stable breastfeeding maintenance (baseline TDEE plus the 450 to 500-calorie lactation add-on), not off the non-lactating number a generic calculator shows. Losing faster than about 1 pound a week, or dropping below the 1,800-calorie floor, is the point to check in with a doctor or lactation consultant.",
+      },
+    ],
+    relatedCalculators: [
+      { title: "BMR Calculator", url: "/health/bmr-calculator", icon: "🔥" },
+      { title: "TDEE / Daily Energy Expenditure Calculator", url: "/health/tdee-daily-energy-expenditure", icon: "💪" },
+      { title: "Calorie Calculator", url: "/health/calorie-calculator", icon: "🍽️" },
+    ],
+    seoTitle: "How Many Calories to Eat While Breastfeeding to Lose Weight",
+    seoDescription:
+      "How many calories to eat while breastfeeding to lose weight? See the exact math: BMR, TDEE, the lactation calorie add-on, and a safe daily calorie target.",
+  },
 ];
 
 // ---------------------------------------------------------------------------
