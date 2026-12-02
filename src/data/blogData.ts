@@ -4120,6 +4120,86 @@ export const blogPosts: BlogPost[] = [
     seoDescription:
       "How many calories to eat while breastfeeding to lose weight? See the exact math: BMR, TDEE, the lactation calorie add-on, and a safe daily calorie target.",
   },
+  {
+    slug: "how-much-of-your-first-mortgage-payment-goes-to-principal",
+    title: "How Much of Your First Mortgage Payment Goes to Principal",
+    excerpt:
+      "On a $350,000 loan at 6.5% over 30 years, only $316.41 of a $2,212.24 first payment — 14.3% — pays down principal; the rest is interest. Here's the exact math and how rate changes the split.",
+    category: "Personal Finance",
+    date: "2026-12-02",
+    author: "Smart Kit Now Editorial Team",
+    readingMinutes: 7,
+    intro:
+      "How much of your first mortgage payment goes to principal? On a typical 30-year loan, very little. For a $350,000 loan at 6.5%, the first monthly payment is $2,212.24, and only $316.41 of it — 14.3% — reduces the loan balance; the remaining $1,895.83 is interest. That split isn't tied to how big the loan is — a $150,000 loan and a $700,000 loan at the same 6.5% rate and 30-year term both send exactly 14.3% of their first payment to principal. What moves the number is the interest rate and the loan term, not the balance or the down payment.",
+    sections: [
+      {
+        heading: "How much of your first mortgage payment goes to principal — the exact math",
+        paragraphs: [
+          "Every mortgage payment splits into two pieces, and the formula for the first one is simple: interest for month one equals the starting loan balance times the monthly interest rate, and principal is whatever's left of the fixed payment after that. For a $350,000 loan at 6.5% (0.065 ÷ 12 = 0.005417 monthly) amortized over 30 years, the fixed payment works out to $2,212.24. Multiply the $350,000 balance by the monthly rate and interest alone is $1,895.83 — leaving just $316.41, or 14.3% of the payment, to pay down the loan. That's the entire calculation; no amortization schedule is needed to find payment one, only the loan amount, the rate, and the term.",
+          "The surprising part is what doesn't affect that 14.3% figure: the loan size. Run the same math on a $150,000 loan at 6.5% over 30 years and the payment is $948.10, with $135.60 to principal — still 14.3%. Scale up to $700,000 and the payment is $4,424.48, with $632.81 to principal — again 14.3%. A bigger down payment lowers your payment and your loan balance, but it does not change the percentage split of that first payment, because interest and principal both scale with the balance in lockstep.",
+          "There's a simple rule behind that: the principal share of payment one equals 1 ÷ (1 + monthly rate) raised to the total number of payments. For the $350,000 example, that's 1 ÷ 1.005417³⁶⁰ = 1 ÷ 6.99 = 14.3% — no loan amount in the formula at all, which is why the balance cancels out. Only the rate and the term change that ratio.",
+          "Note too that the $2,212.24 figure is principal and interest only; property tax and homeowners insurance (if escrowed), plus any PMI, ride on top and don't reduce the loan balance, so a mortgage statement's full payment will usually be higher than this math alone.",
+        ],
+      },
+      {
+        heading: "Why rate and term — not loan size — control the split",
+        paragraphs: [
+          "Lower the rate and interest claims a smaller share of the payment from month one, because the lender is charging less to carry the same balance. On that same $350,000, 30-year loan, dropping the rate from 6.5% to 5% raises the principal share of payment one from 14.3% to 22.4%; at 4% it jumps to 30.2%. Raise the rate instead and the opposite happens — at 7% principal's share falls to 12.3%, and at 8% it's down to 9.1%. The payment itself also moves with rate (from $1,670.95 at 4% up to $2,568.18 at 8%), but the principal percentage moves even faster, because a higher rate inflates the interest piece of a payment that isn't growing nearly as fast.",
+          "Shortening the term moves the split harder than cutting the rate does. Take that identical $350,000 balance at 6.5%, but amortize it over 15 years instead of 30: the payment rises to $3,048.88, yet the interest charge for month one is unchanged at $1,895.83 — it's still 6.5% of $350,000 regardless of term. All of the extra payment flows straight to principal, so principal's share jumps from 14.3% on the 30-year loan to 37.8% on the 15-year loan — more than double, and a bigger jump than dropping the rate all the way from 6.5% to 4% produces on its own (14.3% to 30.2%).",
+        ],
+        bullets: [
+          "30-year term, $350,000 @ 4%: payment $1,670.95 — 30.2% to principal",
+          "30-year term, $350,000 @ 5%: payment $1,878.88 — 22.4% to principal",
+          "30-year term, $350,000 @ 6%: payment $2,098.43 — 16.6% to principal",
+          "30-year term, $350,000 @ 6.5%: payment $2,212.24 — 14.3% to principal",
+          "30-year term, $350,000 @ 7%: payment $2,328.56 — 12.3% to principal",
+          "30-year term, $350,000 @ 8%: payment $2,568.18 — 9.1% to principal",
+          "15-year term, $350,000 @ 6.5%: payment $3,048.88 — 37.8% to principal",
+        ],
+      },
+      {
+        heading: "When does a mortgage payment flip to mostly principal?",
+        paragraphs: [
+          "On the $350,000, 6.5%, 30-year loan, the principal portion doesn't overtake the interest portion until payment 233 — month 233 of 360, or about 19 years and 5 months in. At that point interest has fallen to $1,104.26 and principal has risen to $1,107.98, the first month principal edges ahead. Up to then, every single payment sends more money to the bank than to the homeowner's own equity.",
+          "Over the full first year, the loan pays down about $3,912 in principal against about $22,635 in interest — only 14.74% of everything paid in year one actually builds equity, barely different from the 14.3% in payment one, because the balance has barely moved yet. Equity does build, just slowly at first and then faster once the crossover point passes: after year 1 the homeowner has $3,912 in equity from payments; after year 5, $22,362; after year 10, $53,284; after year 15, $96,043; after year 20 — just past the crossover — $155,172.",
+          "Nearly two-thirds of the 30-year term (19 years 5 months of 30, or 64.7% of the 360 payments) goes by before principal overtakes interest on this loan. Shortening the term moves that crossover dramatically earlier: on the same $350,000 balance at 6.5% but amortized over 15 years instead of 30, principal overtakes interest at payment 53 — about 4 years and 5 months in — because the larger fixed payment forces a much bigger principal share from day one. That's the main reason a shorter term or extra principal payments make such an outsized difference when applied early rather than late, since each one skips ahead on a curve that's still mostly interest.",
+        ],
+      },
+      {
+        heading: "How to calculate your own first-payment split",
+        paragraphs: [
+          "Pull three numbers from your Loan Estimate or Closing Disclosure — the standardized forms the Consumer Financial Protection Bureau requires lenders to provide, with the loan amount, annual interest rate, and term in years all on page one. Divide the rate by 12 for the monthly rate, multiply that by the loan amount for your first month's interest, then subtract that interest from the fixed payment to get the principal share. This math applies to fixed-rate, fully amortizing loans; it doesn't hold for adjustable-rate mortgages after their first reset or for interest-only loans, where no principal is paid at all during the interest-only period.",
+          "Our mortgage amortization calculator runs the full schedule automatically and shows every payment's principal/interest split month by month, not just the first one, so you can see your own crossover point instead of estimating from someone else's example.",
+          "Before locking in a rate or a term, it's worth checking the payment against what you can actually afford long-term, not just how the first payment splits — a house affordability calculator stress-tests the monthly number against income and other debts. And if you already have a mortgage at a meaningfully higher rate than today's, a refinance savings calculator can show whether resetting the rate (and the interest-heavy early schedule that comes with any new loan) still nets out ahead after closing costs.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How much of my first mortgage payment goes to principal?",
+        answer:
+          "It depends only on your interest rate and loan term, not your loan amount. On a 30-year loan at 6.5%, 14.3% of the first payment goes to principal and 85.7% to interest — for example, $316.41 of a $2,212.24 payment on a $350,000 loan. At 5% it's 22.4% to principal; at 7.5% it drops to about 10.6%. A 15-year loan at the same rate sends roughly 38% of the first payment to principal because the fixed payment is larger while the interest charge stays the same.",
+      },
+      {
+        question: "Does a bigger down payment change the percentage that goes to principal?",
+        answer:
+          "No. A bigger down payment lowers your loan balance and your monthly payment, but the percentage split of that first payment between principal and interest stays the same for a given rate and term — a $150,000 loan and a $700,000 loan at 6.5% over 30 years both send 14.3% of payment one to principal. Only the interest rate and the loan term change that ratio.",
+      },
+      {
+        question: "When does a mortgage payment become mostly principal instead of mostly interest?",
+        answer:
+          "On a 30-year loan at 6.5%, the crossover happens around month 233 — about 19 years and 5 months into the loan — when the principal portion first exceeds the interest portion. A shorter term moves that crossover much earlier: on the same balance and rate, a 15-year loan crosses over at payment 53, about 4 years and 5 months in, because its larger required payment forces a much bigger principal share from the start.",
+      },
+    ],
+    relatedCalculators: [
+      { title: "Mortgage Amortization Calculator", url: "/financial/mortgage-amortization", icon: "🏠" },
+      { title: "House Affordability Calculator", url: "/financial/house-affordability", icon: "🏡" },
+      { title: "Refinance Savings Calculator", url: "/financial/refinance-savings", icon: "💰" },
+    ],
+    seoTitle: "How Much of Your First Mortgage Payment Goes to Principal",
+    seoDescription:
+      "How much of your first mortgage payment goes to principal? On a 30-year loan at 6.5%, just 14.3%. See the math, a rate breakdown, and when principal takes over.",
+  },
 ];
 
 // ---------------------------------------------------------------------------
