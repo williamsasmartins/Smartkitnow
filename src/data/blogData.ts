@@ -4200,6 +4200,91 @@ export const blogPosts: BlogPost[] = [
     seoDescription:
       "How much of your first mortgage payment goes to principal? On a 30-year loan at 6.5%, just 14.3%. See the math, a rate breakdown, and when principal takes over.",
   },
+  {
+    slug: "should-i-refinance-my-arm-before-it-resets",
+    title: "Should I Refinance My ARM Before It Resets?",
+    excerpt:
+      "A $350,000 5/1 ARM resetting from a 3.25% teaser to a capped 5.25% still beats a 6.4% fixed refinance on month one — but within two more annual resets it can run $486 a month higher than that fixed payment ever will.",
+    category: "Personal Finance",
+    date: "2026-12-04",
+    author: "Smart Kit Now Editorial Team",
+    readingMinutes: 7,
+    intro:
+      "Should you refinance your ARM before it resets? Usually not for the immediate payment — rate caps typically keep the reset cheaper than today's fixed quote. On a $350,000 5/1 ARM moving from a 3.25% teaser to a capped 5.25%, the new payment is $1,873, still $82 below a 6.4% fixed refinance at $1,955. The real reason to refinance is what happens over the next two resets: under typical caps, that same loan's payment can climb to $2,441 by year 8 — $486 more than the fixed payment would ever be. The right call depends on how many adjustments you have left, not on this month's number alone.",
+    sections: [
+      {
+        heading: "Should I refinance my ARM before it resets? What the caps allow",
+        paragraphs: [
+          "A 5/1 ARM holds a fixed \"teaser\" rate for five years, then adjusts annually based on a rate index plus the lender's margin — but only within limits set by the loan's rate caps. A common structure on 5/1 ARMs is 2/2/5: the first adjustment can't move more than 2 percentage points from the teaser, each later adjustment can't move more than 2 points from the prior rate, and the rate can never rise more than 5 points above the teaser for the life of the loan (the lifetime cap is federally required under Regulation Z; the exact periodic caps are a loan-program feature, so check your Adjustable-Rate Rider for your own numbers). Most conforming ARMs written since 2021 are SOFR-indexed and adjust every six months (5/6, 7/6, or 10/6); a 5/6 typically carries tighter 2/1/5 caps — see the FAQ below for how that changes the timeline.",
+          "Consider a $350,000 5/1 ARM taken out five years ago at a 3.25% teaser rate on a 30-year schedule. The payment for those first five years is $1,523.22, and after 60 payments the balance is down to $312,574. Say the loan's index plus margin would put the new rate at 7.0% — but the 2-point initial cap limits the actual reset to 5.25%. Recast over the 25 years remaining, that produces a new payment of $1,873.09, about $350 more than before but a full $336 a month less than the $2,209.21 an uncapped reset would have charged. The cap just saved this borrower real money on day one of the reset.",
+        ],
+      },
+      {
+        heading: "How high can my ARM payment go after the first reset?",
+        paragraphs: [
+          "Because the periodic cap allows another 2-point jump each year, and the lifetime cap only stops the rate once it's 5 points above the teaser, the loan isn't done moving. If the index simply holds at the same 7.0% used for the first reset, year 7's rate settles at that fully-indexed 7.0% (the periodic cap isn't even the binding constraint), putting the payment at about $2,198.92. But if the index keeps climbing — reaching 8.25% or higher — the worst case under a 2/2/5 structure plays out fast: year 7's rate can rise to 7.25%, pushing the payment to $2,247.46; year 8's rate hits the 8.25% lifetime ceiling (3.25% + 5%), recasting the payment to $2,440.75 — and it's required to stay at or below that ceiling for the rest of the loan, however high the index climbs further.",
+          "Line that up against a fixed-rate refinance locked today and the gap is large. A 30-year fixed refinance on the same $312,574 balance at an illustrative 6.4% lender quote pays $1,955.17 every month, forever. By year 8 of the ARM, its worst-case payment of $2,440.75 is $485.58 higher than that fixed payment — and it arrived in just two adjustment cycles after the first reset. Add up all three years (6, 7, and 8) under the ARM's worst case and the borrower pays $78,735.60 in total — $8,349.48 more than three years of the flat $1,955.17 fixed payment, despite year 6 looking cheaper on the ARM.",
+        ],
+        bullets: [
+          "Years 1–5 (teaser 3.25%): $1,523.22/mo",
+          "Year 6 — first reset, capped at 5.25%: $1,873.09/mo — $82 below the 6.4% fixed option",
+          "Year 7 — periodic cap pushes rate to 7.25%: $2,247.46/mo — $292 above the fixed option",
+          "Year 8 — lifetime cap reached at 8.25%: $2,440.75/mo — $486 above the fixed option",
+          "6.4% 30-year fixed refinance locked in year 5: $1,955.17/mo, unchanged for the life of the loan",
+        ],
+      },
+      {
+        heading: "Is refinancing worth the closing costs?",
+        paragraphs: [
+          "Refinancing isn't free, and it doesn't automatically win. Closing costs typically run 2–5% of the balance; at 2% on that $312,574 balance, that's roughly $6,300. Refinance into a new 30-year fixed term and the payment is $1,955.17, but total interest over the full 30 years is $391,286 — because the clock resets to a fresh 30 years on top of the 5 already paid. Match the 25 years actually remaining instead and the payment rises to $2,091.03, with total interest of $314,735 — a smaller loan-cost penalty for the same protection (the same term-reset trade-off we cover in depth in our piece on refinancing for a 1% lower rate).",
+          "Compare that to the ARM's best case: if the rate never moves past the capped 5.25% for all 25 remaining years, total interest is just $249,353 — cheaper than either fixed option. That's why refinancing right at the reset doesn't look like a clear win on paper: the capped ARM rate is competitive today. What refinancing buys instead is a ceiling on the worst case. The fixed payment never changes; the ARM's can rise for two more years before it's forced to stop climbing. Whether that trade is worth roughly $82 to $218 a month today depends entirely on how much you're willing to bet the index stays calm.",
+        ],
+        bullets: [
+          "ARM best case (stays at capped 5.25% for 25 years): $249,353 in total interest",
+          "Refinance into a new 25-year fixed at 6.4% (matches time remaining): $314,735 in total interest",
+          "Refinance into a new 30-year fixed at 6.4% (resets the clock): $391,286 in total interest",
+        ],
+      },
+      {
+        heading: "A simple rule for deciding",
+        paragraphs: [
+          "Pull two numbers before you decide: the gap between your ARM's current capped rate and today's best fixed quote, and how many adjustment periods remain before your rate can hit its lifetime cap. If that gap is under roughly 1 to 1.5 percentage points and you're within one or two adjustments of the lifetime cap — as in this example, where 5.25% is only 1.15 points below 6.4% and the cap arrives by year 8 — refinancing now trades a modest monthly cost for a hard ceiling on a payment that could otherwise climb nearly $500 higher. If the gap is wider, or you plan to sell or pay off the loan before the next adjustment, riding the capped ARM is usually the cheaper move.",
+          "Comparing payments alone, the $6,300 in closing costs plays out differently depending on where the index goes. If it climbs all the way to the worst case, the fixed loan costs $985 more than the ARM in year 6, but the ARM's year-8 jump flips that to a cumulative lead for the fixed loan, recovering the remaining closing costs by about month 32 after the reset. If the index simply holds at 7.0% instead — the fully-indexed rate used for the first reset, with no further rise — the fixed loan still pulls ahead, just more slowly: it recovers the year-6 gap by year 7 and finishes paying off the closing costs by around month 42. The refinance fails to recover its closing costs on payment alone only if the index falls back and stays low — at roughly 5.8% or below for the rest of the loan, the ARM payment (about $1,973 at 5.8%) sits so close to, or under, the $1,955 fixed payment that the fixed loan's $7,285 head start is never paid back. So this trade pays off under a flat or rising index; it loses only if rates drop meaningfully and stay down.",
+          "Run your own numbers before deciding: a mortgage amortization calculator shows your exact remaining balance and what a new fixed term would cost at any rate you're quoted, a refinance savings calculator turns your real closing-cost estimate into a break-even month, and a loan payment calculator lets you test what a one- or two-point rate jump would do to your current ARM payment before it actually happens. For the mechanics of how resetting the loan term itself can erase a lower rate's savings, see our related post on refinancing for a 1% lower rate.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What do ARM rate caps like 2/2/5 actually mean?",
+        answer:
+          "In a 2/2/5 structure, the first adjustment can't move more than 2 percentage points from the starting (teaser) rate, each later annual adjustment can't move more than 2 points from the prior rate, and the rate can never exceed 5 points above the teaser for the life of the loan. On a 3.25% teaser, that means the first reset is capped at 5.25%, the one after at 7.25%, and the lifetime ceiling is 8.25%. Exact caps vary by lender and loan program, so confirm yours on your Adjustable-Rate Rider or loan note rather than assuming 2/2/5.",
+      },
+      {
+        question: "Is it ever cheaper to refinance an ARM right at the reset?",
+        answer:
+          "Not usually on the month-one payment, if your initial cap keeps the reset rate below today's fixed-rate quotes — in the example here, the capped 5.25% ARM payment ($1,873) is still lower than a 6.4% fixed refinance ($1,955). Refinancing at the reset is about protecting against the next one or two adjustments, which can legally climb another 2 to 3 points before hitting the lifetime cap, not about saving money immediately.",
+      },
+      {
+        question: "What if my ARM has no rate caps or unusually high ones?",
+        answer:
+          "A lifetime maximum rate is required by federal law (Regulation Z, 12 CFR 1026.30) on virtually all U.S. ARMs secured by a home, but periodic caps are a loan-program feature that varies a lot — some loan programs are tighter (like 2/2/5) and some allow bigger jumps per adjustment. The fewer and smaller your periodic caps, the less protection you have against the next reset, which pushes the math further toward refinancing into a fixed rate now rather than waiting to see what the index does.",
+      },
+      {
+        question: "What if my ARM adjusts every six months (a 5/6 SOFR ARM)?",
+        answer:
+          "Most conforming ARMs written since the 2021 shift away from LIBOR are SOFR-indexed and adjust every six months (common terms are 5/6, 7/6, and 10/6). A 5/6 SOFR ARM typically carries tighter Fannie Mae/Freddie Mac standard caps of 2/1/5 (2 points initial, 1 point per later adjustment, 5 points lifetime) rather than the 2/2/5 used in this example. On the same 3.25% teaser, that ladder runs 5.25% at the first reset, then 6.25%, 7.25%, and the 8.25% lifetime cap — reached about 18 months after the first reset instead of the 24 months in the annual 2/2/5 case. Check your Adjustable-Rate Rider for your loan's actual index, margin, and cap structure before assuming either pattern applies to you.",
+      },
+    ],
+    relatedCalculators: [
+      { title: "Refinance Savings Calculator", url: "/financial/refinance-savings", icon: "💰" },
+      { title: "Mortgage Payment & Amortization Calculator", url: "/financial/mortgage-amortization", icon: "🏠" },
+      { title: "Loan Payment Calculator", url: "/financial/loan-payment", icon: "💵" },
+    ],
+    seoTitle: "Should I Refinance My ARM Before It Resets?",
+    seoDescription:
+      "Should I refinance my ARM before it resets? A $350,000 5/1 ARM shows a capped 5.25% reset beating a 6.4% fixed loan now, but risking $486 more in 2 years.",
+  },
 ];
 
 // ---------------------------------------------------------------------------
