@@ -4285,6 +4285,79 @@ export const blogPosts: BlogPost[] = [
     seoDescription:
       "Should I refinance my ARM before it resets? A $350,000 5/1 ARM shows a capped 5.25% reset beating a 6.4% fixed loan now, but risking $486 more in 2 years.",
   },
+  {
+    slug: "does-rounding-up-your-mortgage-payment-save-money",
+    title: "Does Rounding Up Your Mortgage Payment Save Money?",
+    excerpt:
+      "A $300,000 mortgage shows exactly how much rounding up your payment saves — and why the size of the round-up matters far more than the habit.",
+    category: "Personal Finance",
+    date: "2026-12-07",
+    author: "Smart Kit Now Editorial Team",
+    readingMinutes: 8,
+    intro:
+      "Rounding up your mortgage payment does save money — but how much depends entirely on how far you round. On a $300,000, 30-year loan at 7.25%, the exact required payment is $2,046.53 a month. Round that up to the nearest $50 ($2,050) and you save about $3,183 in interest and 2 months off the loan — barely noticeable. Round up to the nearest $100 ($2,100) instead, and the savings jump to roughly $43,500 in interest and about 2.4 years off the term. The size of the round-up matters far more than the habit of rounding itself, and the numbers below show exactly where the payoff kicks in.",
+    sections: [
+      {
+        heading: "Does Rounding Up Your Mortgage Payment Save Money? The Mechanism",
+        paragraphs: [
+          "Yes, rounding up saves money, because every extra dollar you send above the required payment goes straight to principal (once your servicer applies it that way), not interest. That lowers the balance future interest gets calculated against for every remaining month on the loan, not just the month you paid extra. A dollar of extra principal paid in year one removes interest charges across all 29 years that follow, which is why even small round-ups compound into real savings over a 30-year term.",
+          "But the effect is proportional to the extra dollar amount, not to the act of rounding. Rounding a $2,046.53 payment up to $2,050 adds only $3.47 of extra principal a month, about 0.17% more than required. Rounding to $2,100 instead adds $53.47 a month, more than 15 times as much extra principal, and the interest savings scale with it. Rounding is also arbitrary by nature: a $2,001 payment rounded to the nearest $50 adds $49 a month, while a $2,046.53 payment adds just $3.47 under the same rule. Pick a dollar amount you want to add first, then check whether it happens to land near a round number, not the other way around.",
+        ],
+      },
+      {
+        heading: "The Baseline: A $300,000 Loan at 7.25% Over 30 Years",
+        paragraphs: [
+          "Start with the loan math everything else gets measured against. A $300,000 mortgage at a 7.25% fixed rate over 30 years carries a required principal-and-interest payment of $2,046.53 a month. Paid exactly as scheduled with no extra principal, the loan runs the full 360 months and costs $436,749 in total interest: more than the $300,000 borrowed, since the interest alone comes to about 1.46 times the loan amount.",
+          "Plug your own balance, rate, and term into the mortgage calculator to get your exact required payment first, then test a few amounts above it the same way this example does, before deciding how far to round.",
+        ],
+      },
+      {
+        heading: "How Much Does Rounding Up to the Nearest $100 Save?",
+        paragraphs: [
+          "Four payment levels on the identical $300,000 loan show exactly how much the round-up amount matters:",
+          "The nearest-$50 round-up barely registers: $3.47 extra a month isn't enough to bend the curve, saving a little over $3,000 across 30 years. The nearest-$100 round-up is the first tier that produces a result worth noticing: 29 fewer months and over $43,000 saved, for less than $54 a month in extra cash. Savings keep growing with every extra dollar, but each additional dollar saves a little less than the one before it: about $917 of interest per extra $1 a month at the $50 tier, versus about $814 at the $100 tier and $672 at the $150 tier. That diminishing return is still worth taking; it just means doubling your extra payment doesn't quite double your savings.",
+        ],
+        bullets: [
+          "Exact required payment — $2,046.53/mo → 360 months, $436,749 total interest (baseline)",
+          "Round up to nearest $50 ($2,050, +$3.47/mo) → 358 months, $433,567 interest → saves $3,183 and 2 months",
+          "Round up to nearest $100 ($2,100, +$53.47/mo) → 331 months, $393,251 interest → saves $43,498 and about 2.4 years (29 months)",
+          "Flat extra $150/month ($2,196.53) → 290 months, $335,938 interest → saves $100,811 and 5 years 10 months (70 months)",
+        ],
+      },
+      {
+        heading: "How Do You Make Sure a Round-Up Goes to Principal?",
+        paragraphs: [
+          'Confirm with your loan servicer that the extra amount is applied directly to principal, not held as an advance toward next month\'s bill or parked as an unapplied credit. Many servicers default to holding extra money unless you specify "apply to principal" in the online payment portal or on a paper check\'s memo line. Check your statement the month after your first round-up: the principal balance should drop by more than the scheduled amortization alone would explain.',
+          "Also check your loan documents for a prepayment penalty. Under the CFPB's Ability-to-Repay/Qualified Mortgage rule (12 CFR 1026.43(g)), in effect since January 2014, a home loan can carry a prepayment penalty only if it's a fixed-rate qualified mortgage that isn't higher-priced, and even then the penalty is capped at 2% of the amount you prepay in years one and two, 1% in year three, and nothing after that. Most owner-occupied and second-home loans written since 2014 have none, but business-purpose loans, such as mortgages on rental or investment properties, fall outside this rule and can still carry one, so check your note either way. And rounding only pays off once it's actually the best use of that money: extra principal earns a guaranteed 7.25% here, but higher-rate debt like a 22% credit card balance should be paid off first, and most planners also fund an emergency cushion and any employer 401(k) match ahead of mortgage prepayment.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is rounding up my mortgage payment the same as paying biweekly?",
+        answer:
+          "No. A true biweekly plan collects half your payment every two weeks (26 times a year), which works out to one extra full monthly payment annually: $2,046.53 in this example. Rounding up to the nearest $100 instead adds just $641.64 a year ($53.47 × 12). Biweekly plans add more than three times as much extra principal per year, so they save more total interest, as long as the plan really makes 26 half-payments a year and applies that extra 13th payment to principal. Some bank 'biweekly' programs only collect 24 times a year or hold the 13th payment, which erases most or all of the benefit.",
+      },
+      {
+        question: "Does rounding up shorten my loan term, or just lower my balance at the same payoff date?",
+        answer:
+          "It shortens the term. Your required payment stays the same, so a lower balance means the loan reaches $0 sooner: 331 months instead of 360 at the nearest-$100 round-up in this example. Your loan's official maturity date doesn't change on paper; you simply make the last payment early. The one exception is if you ask your servicer for a recast, which re-amortizes the lower balance over the remaining months to your original maturity date and lowers your monthly payment instead, giving up the time savings unless you keep paying the old, higher amount. The real risk is extra money sitting as an advance on next month's bill rather than posting to principal, so confirm it's applied correctly.",
+      },
+      {
+        question: "What round-up amount gives the best return for the least extra cash?",
+        answer:
+          "On this $300,000, 7.25% example, the nearest-$100 round-up ($53.47 extra a month) is the clearest inflection point — the smallest amount tested that meaningfully bends the curve, saving about $43,500 in interest for under $650 a year in extra payments. Rounding to the nearest $50 costs almost nothing extra but also saves almost nothing ($3,183); a flat $150 extra saves more in absolute terms but costs roughly triple the monthly cash of the $100 tier.",
+      },
+    ],
+    relatedCalculators: [
+      { title: "Mortgage Payment & Amortization Calculator", url: "/financial/mortgage-amortization", icon: "🏠" },
+      { title: "Refinance Savings Calculator", url: "/financial/refinance-savings", icon: "💰" },
+      { title: "Compound Interest Calculator", url: "/financial/compound-interest", icon: "📈" },
+    ],
+    seoTitle: "Does Rounding Up Your Mortgage Payment Save Money?",
+    seoDescription:
+      "Does rounding up your mortgage payment save money? A $300,000 loan at 7.25% shows rounding to $2,100 saves $43,500 in interest and 2+ years off a 30-year loan.",
+  },
 ];
 
 // ---------------------------------------------------------------------------
