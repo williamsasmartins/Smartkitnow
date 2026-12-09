@@ -4358,6 +4358,85 @@ export const blogPosts: BlogPost[] = [
     seoDescription:
       "Does rounding up your mortgage payment save money? A $300,000 loan at 7.25% shows rounding to $2,100 saves $43,500 in interest and 2+ years off a 30-year loan.",
   },
+  {
+    slug: "how-much-does-it-cost-to-charge-an-ev-at-home-per-month",
+    title: "How Much Does It Cost to Charge an EV at Home per Month?",
+    excerpt:
+      "Charging an EV at home runs about $56 a month for a typical driver — here's the exact math by efficiency and electricity rate, plus why public fast charging can erase the savings.",
+    category: "Automotive",
+    date: "2026-12-09",
+    author: "Smart Kit Now Editorial Team",
+    readingMinutes: 8,
+    intro:
+      "Charging an EV at home costs about $56 a month for a typical driver covering 1,000 miles, assuming a vehicle that gets 3.2 miles per kWh — the EPA combined rating for an efficient compact crossover EV — and the 2026 U.S. average residential electricity rate of $0.18 per kWh. That works out to roughly 313 kWh of electricity, or about 5.6 cents per mile driven. The number moves on two variables: your EV's efficiency and your local electricity rate. A highly efficient sedan can cost closer to $45 a month on the same miles, while a heavier electric truck can run $90 or more. For comparison, a 25-MPG gas car covering the same 1,000 miles costs about $140 a month at $3.50 a gallon — roughly 2.5 times as much as the typical EV, though that gap nearly disappears if you rely on public fast chargers instead of charging at home.",
+    sections: [
+      {
+        heading: "How Much Does It Cost to Charge an EV at Home per Month? The Formula",
+        paragraphs: [
+          "Home charging cost comes from three numbers: how many miles you drive in a month, how many miles your EV gets per kilowatt-hour (kWh) of electricity, and what your utility charges per kWh. Divide monthly miles by efficiency to get kWh used, then multiply by your electricity rate: monthly cost = (miles ÷ mi/kWh) × $/kWh. Everything else in this guide is just that formula run with different inputs.",
+          "Take a typical driver covering 1,000 miles a month in an EV that averages 3.2 miles per kWh — the EPA combined rating for a front-wheel-drive Chevrolet Equinox EV, one of the more efficient mainstream crossovers (Edmunds measured it slightly better in real-world testing, at roughly 3.45 mi/kWh). That's 1,000 ÷ 3.2 = 312.5 kWh for the month. At the 2026 U.S. average residential rate of $0.18 per kWh, the bill comes to 312.5 × $0.18 = $56.25. That's the baseline every comparison below builds on.",
+          "That $56.25 is a meter-to-wheels number, and EPA ratings already bake in about 10% lost as heat during Level 2 home charging. If you're estimating from your car's dashboard readout instead of the EPA sticker, add that loss back in: $56.25 ÷ 0.90 ≈ $63 a month is closer to what actually shows up on your electric bill. That's a common reason home-charging estimates run a little low — the dashboard shows what reached the battery, not what left the wall outlet.",
+        ],
+      },
+      {
+        heading: "Cost by EV Efficiency: Sedans vs. Trucks",
+        paragraphs: [
+          "Efficiency swings the bill more than almost anything else, because it changes how many kWh you buy in the first place. A lighter, aerodynamic sedan can need less than half the electricity of a heavier electric truck to cover the same 1,000 miles — the gap shows up directly in the monthly cost, not just on a spec sheet.",
+          "At the same 2026 national average rate of $0.18/kWh and 1,000 miles a month, here's how three EPA-rated efficiency tiers compare:",
+        ],
+        bullets: [
+          "Efficient sedan (Tesla Model 3 RWD, Hyundai Ioniq 6 RWD) at 4.0 mi/kWh: 250 kWh/month → $45/month → $540/year → 4.5 cents per mile",
+          "Typical crossover (Chevrolet Equinox EV FWD) at 3.2 mi/kWh: 313 kWh/month → $56/month → $675/year → 5.6 cents per mile",
+          "Electric truck (Ford F-150 Lightning) at 2.0 mi/kWh: 500 kWh/month → $90/month → $1,080/year → 9.0 cents per mile",
+        ],
+      },
+      {
+        heading: "Your Electricity Rate Matters as Much as Your Car",
+        paragraphs: [
+          "Run the same 1,000-mile month in the same 3.2 mi/kWh EV (312.5 kWh) and swap only the electricity rate, and the bill more than triples from cheapest to most expensive region. Rate, not car choice, often decides whether home charging feels nearly free or barely cheaper than gas.",
+          "Using the U.S. Energy Information Administration's residential rate data as a guide, here's the same 312.5 kWh billed at four real regional rates:",
+        ],
+        bullets: [
+          "Washington (~$0.12/kWh, cheap hydro power): $38/month",
+          "U.S. average in 2026 (~$0.18/kWh): $56/month",
+          "California (~$0.32/kWh): $100/month",
+          "Hawaii (~$0.42/kWh, the most expensive grid in the U.S.): $131/month",
+        ],
+      },
+      {
+        heading: "Home Charging vs. Gas vs. Public Fast Charging",
+        paragraphs: [
+          "Against gasoline, home charging wins clearly at the national average rate. A 25-MPG gas car driving the same 1,000 miles a month at $3.50/gallon costs 1,000 ÷ 25 × $3.50 = $140/month — about $84 more than the $56 EV baseline, or roughly $1,005 a year saved by charging at home instead of filling up.",
+          "That advantage shrinks fast, and can disappear entirely, if home charging isn't available and you rely on public DC fast chargers instead. Networks like Electrify America and EVgo averaged roughly $0.50 per kWh nationally in 2026, nearly 3 times the home rate. The same 312.5 kWh at $0.50/kWh comes to $156/month — more than the $140 gas car. The EV cost advantage comes almost entirely from charging at home overnight on a residential rate; an EV charged exclusively at public fast chargers can end up costing more than driving a gas car the same distance.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How many kWh does it take to charge an EV at home each month?",
+        answer:
+          "For a typical driver covering 1,000 miles a month, expect about 313 kWh at a realistic 3.2 miles-per-kWh efficiency. Efficient sedans use closer to 250 kWh for the same mileage, while heavier EVs like electric trucks can use 500 kWh or more.",
+      },
+      {
+        question: "Is public fast charging more expensive than charging at home?",
+        answer:
+          "Yes, substantially. Public DC fast chargers averaged roughly $0.50/kWh nationally in 2026 versus about $0.18/kWh for home electricity — nearly 3 times as much. For 1,000 miles a month in a 3.2 mi/kWh EV, that's the difference between a $56 home-charging bill and a $156 public-charging bill.",
+      },
+      {
+        question: "Does EV home charging raise your electric bill a lot?",
+        answer:
+          "For an average driver it adds about 313 kWh and $56 a month at the 2026 national electricity rate — roughly a third more electricity than the 860-900 kWh an average U.S. home already uses in a month, per EIA data. The exact increase depends on your EV's efficiency and your local utility rate, which can range from around $38/month in low-cost states to $131/month or more in the most expensive ones.",
+      },
+    ],
+    relatedCalculators: [
+      { title: "ICE vs EV Ownership Cost (5 Years)", url: "/automotive/ice-vs-ev-ownership-cost-5y", icon: "🔌" },
+      { title: "Trip Fuel Cost Calculator", url: "/automotive/trip-fuel-cost", icon: "⛽" },
+      { title: "Total Cost of Ownership Calculator", url: "/automotive/tco-total-cost-ownership", icon: "🚙" },
+    ],
+    seoTitle: "How Much Does It Cost to Charge an EV at Home per Month?",
+    seoDescription:
+      "See exactly how much it costs to charge an EV at home per month: about $56 for a typical driver, by EV efficiency, electricity rate, and vs. gas cost.",
+  },
 ];
 
 // ---------------------------------------------------------------------------
