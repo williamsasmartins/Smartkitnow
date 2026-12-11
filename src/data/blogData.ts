@@ -4437,6 +4437,103 @@ export const blogPosts: BlogPost[] = [
     seoDescription:
       "See exactly how much it costs to charge an EV at home per month: about $56 for a typical driver, by EV efficiency, electricity rate, and vs. gas cost.",
   },
+  {
+    slug: "how-long-to-break-even-on-refinancing-closing-costs",
+    title: "How Long to Break Even on Refinancing Closing Costs",
+    excerpt:
+      "Refinancing a $320K loan from 7.25% to 6.25% saves $213 a month, but $4,800 in closing costs means you don't actually profit until month 23 — here's the exact formula, two comparison tables, and the term-reset trap most guides skip.",
+    category: "Personal Finance",
+    date: "2026-12-11",
+    author: "Smart Kit Now Editorial Team",
+    readingMinutes: 7,
+    intro:
+      "How long to break even on refinancing closing costs comes down to one division: total closing costs ÷ monthly payment savings. On a $320,000 loan refinanced from 7.25% to 6.25% with $4,800 in closing costs, the payment drops from $2,182.96 to $1,970.30 — a savings of $212.67 a month — so $4,800 ÷ $212.67 ≈ 22.6 months, or about 23 months, just under two years. Sell or refinance again before that point and the closing costs end up costing more than the lower rate saved. Three things decide your own number: how much your rate actually drops, what the lender charges you, and the loan term you pick.",
+    sections: [
+      {
+        heading: "How Long to Break Even on Refinancing Closing Costs: The Formula",
+        paragraphs: [
+          "The formula has two inputs. Monthly savings is your old principal-and-interest payment minus the new one — property taxes and insurance don't change when you refinance, so leave them out of the comparison.",
+          "Total closing costs come from Section D (Total Loan Costs) and Section E (Taxes and Other Government Fees) on page 2 of your CFPB-mandated Loan Estimate. Skip Section F (Prepaids) and Section G (Initial Escrow Payment) — you'd owe those regardless of refinancing, so they aren't a true cost of the refinance itself.",
+          "Divide total closing costs by monthly savings and you get the number of months before the refinance pays for itself. A rate drop that saves $50 a month against $5,000 in costs takes 100 months — over 8 years — to break even, a bad trade for most homeowners. A drop that saves $300 a month against the same $5,000 breaks even in under 17 months, usually worth doing even if you might move in a few years.",
+        ],
+      },
+      {
+        heading: "Worked Example: $320,000 Loan From 7.25% to 6.25%",
+        paragraphs: [
+          "Start with a $320,000 balance on a 30-year fixed loan at 7.25%: the payment is $2,182.96. Refinance into a new 30-year loan at 6.25% and the payment drops to $1,970.30 — a monthly savings of $212.67, call it $213. The lender quotes $4,800 in closing costs. Divide $4,800 by $212.67 and you get 22.6 months, so it takes about 23 months before the lower payment has fully repaid what you spent to get it.",
+          "That window cuts both ways. Sell the house or refinance again just 12 months in, and you've collected 12 × $212.67 ≈ $2,552 in savings against the $4,800 you paid upfront — a net loss of about $2,248, even though the rate was lower the whole time. The refinance only turns into a net gain in month 23 and beyond; every month after that is savings with no further cost attached.",
+        ],
+      },
+      {
+        heading: "Break-Even Time by Rate Drop",
+        paragraphs: [
+          "The size of your rate drop sets your monthly savings, which sets your break-even time. Because break-even is just costs ÷ savings, the biggest swings happen at the small end. Going from a 0.25% rate improvement to a 0.50% one cuts break-even by 44 months (88.9 → 44.7), while going from a 1.25% drop to a 1.50% one only saves about 3 months (18.2 → 15.2). A lender offering a token 0.25% discount isn't offering much — the real payoff shows up once the drop passes about 0.75%.",
+          "Here's the full breakdown on the same $320,000, 30-year loan starting at 7.25%, holding closing costs fixed at $4,800:",
+        ],
+        bullets: [
+          "0.25% drop (7.25% → 7.00%): payment $2,128.97, saves $54.00/mo → break-even 88.9 months (7.4 years)",
+          "0.50% drop (7.25% → 6.75%): payment $2,075.51, saves $107.45/mo → break-even 44.7 months (3.7 years)",
+          "0.75% drop (7.25% → 6.50%): payment $2,022.62, saves $160.35/mo → break-even 29.9 months (2.5 years)",
+          "1.00% drop (7.25% → 6.25%): payment $1,970.30, saves $212.67/mo → break-even 22.6 months (1.9 years)",
+          "1.25% drop (7.25% → 6.00%): payment $1,918.56, saves $264.40/mo → break-even 18.2 months (1.5 years)",
+          "1.50% drop (7.25% → 5.75%): payment $1,867.43, saves $315.53/mo → break-even 15.2 months (1.3 years)",
+        ],
+      },
+      {
+        heading: "Break-Even Time by Closing Costs",
+        paragraphs: [
+          "Closing costs vary by lender, loan size, and whether you buy points, and they move the break-even math just as much as the rate drop. The rule: refinancing is worth it only if you expect to keep the loan longer than your break-even period. If you might sell within 2 years, negotiate the costs down or ask about a lender-credit (\"no-cost\") refinance, where the lender covers some or all of the fees in exchange for a slightly higher rate — a faster break-even in trade for a smaller rate cut.",
+          "Holding the 7.25% → 6.25% rate drop fixed ($212.67 saved per month), here's how break-even time changes with the closing-cost quote:",
+        ],
+        bullets: [
+          "$2,000 closing costs → break-even 9.4 months (0.8 years)",
+          "$3,500 closing costs → break-even 16.5 months (1.4 years)",
+          "$4,800 closing costs → break-even 22.6 months (1.9 years)",
+          "$6,500 closing costs → break-even 30.6 months (2.5 years)",
+          "$8,000 closing costs → break-even 37.6 months (3.1 years)",
+        ],
+      },
+      {
+        heading: "What If You Roll Closing Costs Into the Loan?",
+        paragraphs: [
+          "Rolling the $4,800 into the loan balance instead of paying cash is a different trade, not a shortcut. It adds $29.55 to the new payment (balance $324,800 instead of $320,000 at 6.25%), trimming net monthly savings from $212.67 to $183.11 versus the old 7.25% payment.",
+          "You pay nothing at closing, but you're still paying for the $4,800 — just spread out with interest. Hold the loan the full 30 years and that adds roughly $5,840 in extra interest, for a true cost near $10,640 on a $4,800 line item.",
+        ],
+      },
+      {
+        heading: "When Break-Even Math Misleads: Resetting Your Loan Term",
+        paragraphs: [
+          "Every example above assumes the new loan runs the full 30 years, same as the old one. Most real refinances don't work that way: if you're five years into a 30-year loan and refinance into another 30-year loan, you add those 5 years back onto your payoff date, even though the break-even math looks identical.",
+          "That reset can turn a fast break-even into a worse deal overall. In a worked example elsewhere on this site, a $302,012 balance with 25 years actually remaining refinances from 7.25% to 6.25% into a new 30-year term: it saves $323 a month and, against $6,000 in closing costs, breaks even in 19 months, but costs $14,545 more in total interest than keeping the original loan, because the term resets by 5 years. Matching the 25 years actually remaining instead turns that same rate drop into a $57,205 total-interest savings — see \"Is Refinancing Worth It for a 1% Lower Rate?\" for the full math. Always ask your lender for a quote at your remaining term, not just their default 30-year offer, before trusting break-even alone.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What closing costs actually count toward the break-even number?",
+        answer:
+          "Only the true cost of refinancing: origination fee, discount points, appraisal, credit report, title insurance, and recording fees — Section D and E of the Loan Estimate. Leave out escrow prepaids for property tax and homeowners insurance (Sections F and G); you'd owe those regardless of refinancing.",
+      },
+      {
+        question: "Does rolling closing costs into the loan change the math?",
+        answer:
+          "Yes, but not the way people assume. Financing $4,800 into a new 30-year loan at 6.25% instead of paying cash adds about $29.55 to the payment, trimming net savings from $212.67 to $183.11 a month versus the old payment. You pay nothing at closing, but you're still paying for the $4,800 — now with interest, which adds up to roughly $5,840 over the full term for a true cost near $10,640.",
+      },
+      {
+        question: "Is a break-even under 2 years considered good for a refinance?",
+        answer:
+          "Under 24 months is strong, since most homeowners recoup closing costs quickly even with an average time in the home. A break-even of 24 to 36 months is still worth it if you're confident you'll stay 5 or more years. Beyond about 4 years, check total interest too — a fast break-even doesn't always mean the better deal once the loan term resets.",
+      },
+    ],
+    relatedCalculators: [
+      { title: "Refinance Savings Calculator", url: "/financial/refinance-savings", icon: "💰" },
+      { title: "Mortgage Payment & Amortization Calculator", url: "/financial/mortgage-amortization", icon: "🏠" },
+      { title: "Loan Payment Calculator", url: "/financial/loan-payment", icon: "💵" },
+    ],
+    seoTitle: "How Long to Break Even on Refinancing Closing Costs",
+    seoDescription:
+      "See how long to break even on refinancing closing costs: a $320K refi from 7.25% to 6.25% breaks even in about 23 months, with the formula and two tables.",
+  },
 ];
 
 // ---------------------------------------------------------------------------
