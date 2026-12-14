@@ -4596,7 +4596,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "How thick should a garage slab be if I'll park a truck or RV on it?",
         answer:
-          "Go with 6 inches, reinforced with wire mesh or rebar. 3,000 psi concrete is fine in mild climates, but freeze-thaw regions typically require at least 3,500 psi with 5-7% air entrainment under code in severe freeze-thaw regions (IRC Table R402.2). Including the thickened perimeter edge most garage slabs get, that's 13.75 cubic yards ordered for a 24x24 footprint — versus 10.5 cubic yards for a 4-inch slab meant for passenger cars only.",
+          "Go with 6 inches, reinforced with wire mesh or rebar. 3,000 psi concrete is fine in mild climates, but severe freeze-thaw regions typically require at least 3,500 psi with 5-7% air entrainment under code (IRC Table R402.2). Including the thickened perimeter edge most garage slabs get, that's 13.75 cubic yards ordered for a 24x24 footprint — versus 10.5 cubic yards for a 4-inch slab meant for passenger cars only.",
       },
       {
         question: "How many bags of concrete would a 24x24 garage slab take?",
