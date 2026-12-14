@@ -4534,6 +4534,90 @@ export const blogPosts: BlogPost[] = [
     seoDescription:
       "See how long to break even on refinancing closing costs: a $320K refi from 7.25% to 6.25% breaks even in about 23 months, with the formula and two tables.",
   },
+  {
+    slug: "how-much-concrete-for-a-24x24-garage-slab",
+    title: "How Much Concrete for a 24x24 Garage Slab?",
+    excerpt:
+      "A 24x24 garage slab takes 7.1 cubic yards of concrete at 4 inches (an 8-yard order), or a 10.5-yard order once you add the thickened edge most garage slabs actually get.",
+    category: "Home & Construction",
+    date: "2026-12-14",
+    author: "Smart Kit Now Editorial Team",
+    readingMinutes: 7,
+    intro:
+      "A 24x24 garage slab needs about 7.1 cubic yards of concrete at a standard 4-inch thickness, or roughly 10.7 cubic yards at 6 inches — the depth most contractors recommend if you'll park a truck, RV, or a vehicle lift on it. After the usual 10% waste allowance and rounding up to the nearest quarter yard, that's an 8.0-cubic-yard order at 4 inches or an 11.75-cubic-yard order at 6 inches for the flat field alone. Add the thickened perimeter edge most garage slabs are actually poured with, and the real order climbs to 10.5 and 13.75 cubic yards. Here's the full math at three thicknesses, with and without that edge, plus why bagged concrete stops making sense long before you reach this size and what the pour actually costs.",
+    sections: [
+      {
+        heading: "Why a Garage Slab Isn't Poured Like a Patio",
+        paragraphs: [
+          "A patio or shed slab only carries foot traffic and furniture, so 4 inches of concrete is plenty. A garage slab carries a vehicle's full weight resting on four small tire contact patches — a sedan runs 3,000 to 4,500 lbs, a pickup or full-size SUV 5,000 to 7,000 lbs — and turning the steering wheel while the car sits still grinds that load hard into one spot. That's why most contractors treat 4 inches as the floor for a slab that will only ever see passenger cars, but push to 5 or 6 inches the moment a truck, RV, trailer, or a vehicle lift enters the picture.",
+          "A garage slab also wants a compacted gravel base of 4 to 6 inches underneath for drainage and stability, and a 24-foot span will crack somewhere from ordinary shrinkage regardless — control joints just decide where that crack happens instead of leaving it to chance. The common rule (per ACI guidance) is spacing in feet equal to 2 to 3 times the thickness in inches, so roughly 8 to 12 feet apart on a 4-inch slab, splitting a 24x24 footprint into four 12x12 panels or nine 8x8 panels. Wire mesh or rebar doesn't stop that cracking either; it just holds the cracks that do form tight. 3,000 psi concrete is fine in mild climates, but most codes (IRC Table R402.2) require at least 3,500 psi with 5-7% air entrainment for garage floor slabs in severe-weathering (hard freeze-thaw) regions — check your local adoption before ordering.",
+        ],
+      },
+      {
+        heading: "How Much Concrete for a 24x24 Garage Slab at 4, 5, and 6 Inches?",
+        paragraphs: [
+          "The formula is volume = length × width × thickness, with thickness converted from inches to feet, then the result divided by 27 to get the cubic yards concrete is actually sold in. For 24 ft × 24 ft, the flat-field area is 576 square feet, so only the thickness changes between the options below.",
+          "Here's the raw volume for the flat field at each common thickness, plus what you'd order after the standard 10% waste allowance, rounded up to the nearest quarter yard — the increment most ready-mix suppliers sell in. This is the flat field only; the next section adds the thickened perimeter edge most garage slabs actually get poured with.",
+        ],
+        bullets: [
+          "4 inches (passenger cars): 576 × (4/12) ÷ 27 = 7.11 cu yd raw → order 8.0 cu yd (flat field only)",
+          "5 inches (mixed use, occasional truck): 576 × (5/12) ÷ 27 = 8.89 cu yd raw → order 10.0 cu yd (flat field only)",
+          "6 inches (truck, RV, or vehicle lift): 576 × (6/12) ÷ 27 = 10.67 cu yd raw → order 11.75 cu yd (flat field only)",
+        ],
+      },
+      {
+        heading: "What the Flat-Field Math Misses: The Thickened Edge",
+        paragraphs: [
+          "Most garage slabs aren't poured as a uniform flat rectangle — they're poured monolithically with a thickened perimeter edge, a turned-down lip that acts like a shallow footing for bearing, instead of building a separate stem-wall foundation. A common detail runs about 12 inches deep by 12 inches wide around the full perimeter, regardless of the flat field's thickness; treat 12 inches as illustrative, since actual size depends on your local code. In deep-frost climates, a thickened edge alone usually isn't enough for frost protection — you'll need either a deeper footing below the frost line or frost-protected shallow foundation (FPSF) insulation, so check your local frost depth before finalizing the detail.",
+          "For a 24x24 slab, that 12-inch-wide band covers 576 − (22 × 22) = 92 square feet around the edge (the inner 22x22 field is what's left once you move 1 foot in from every side). Add that band's extra depth below the flat field's own thickness, run it through the same 10% waste and quarter-yard rounding, and the real order looks like this:",
+        ],
+        bullets: [
+          "4-inch field + 12-inch edge: 7.11 + 2.27 = 9.38 cu yd raw → order 10.5 cu yd",
+          "5-inch field + 12-inch edge: 8.89 + 1.99 = 10.88 cu yd raw → order 12.0 cu yd",
+          "6-inch field + 12-inch edge: 10.67 + 1.70 = 12.37 cu yd raw → order 13.75 cu yd",
+        ],
+      },
+      {
+        heading: "Can You Just Use Bags of Concrete for a 24x24 Garage Slab?",
+        paragraphs: [
+          "An 80-lb bag of ready-mix concrete yields about 0.6 cubic feet once mixed, so roughly 45 bags make one cubic yard before waste (27 ÷ 0.6 = 45). That's fine for a small pour like a single fence-post footing — a 12-inch-diameter hole poured 24 inches deep is about 1.57 cubic feet, which rounds up to 3 bags with waste included.",
+          "A 24x24 garage slab is a different order of magnitude. Just the flat 4-inch field needs about 352 bags once you add the standard 10% waste allowance (320 bags before waste), weighing roughly 14.1 tons total — and the thickened edge adds more on top of that. Around 1 to 1.5 cubic yards, bags and a short-loaded ready-mix truck cost about the same, since the truck's short-load fee offsets its lower per-yard price. But at the 10.5 to 13.75 cubic yards a garage slab actually needs, ready-mix is clearly cheaper per yard and dramatically less labor, because the concrete arrives already mixed and gets placed in one continuous pour instead of hundreds of separate batches racing a 60-to-90-minute working window.",
+        ],
+      },
+      {
+        heading: "Ordering Ready-Mix: Minimums and What It Costs",
+        paragraphs: [
+          "Ready-mix suppliers typically sell in quarter-yard increments and may charge a short-load fee under their order minimum — commonly 3 to 5 cubic yards, though some set it as high as an 8-yard minimum. Order the full amount with the thickened edge included (10.5 cubic yards at 4 inches, 13.75 at 6 inches) and you'll usually clear even the higher minimums, unlike a small patio or walkway pour that often doesn't.",
+          "Material and delivery for that ready-mix typically runs $140 to $175 per cubic yard, putting the concrete itself at roughly $1,470 to $1,838 for the 4-inch slab or $1,925 to $2,406 for the 6-inch slab — before gravel base, forms, reinforcement, and finishing labor. Installed by a professional, 2026 national estimates put a basic 4-inch, 576-sq-ft garage slab at about $4 to $8 per square foot ($2,300 to $4,600 total), rising to roughly $6 to $12 per square foot (about $3,500 to $6,900) for a thicker, reinforced 6-inch slab with heavier edge work — so the raw concrete itself is typically only a third to two-thirds of what the finished, installed job actually costs.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How thick should a garage slab be if I'll park a truck or RV on it?",
+        answer:
+          "Go with 6 inches, reinforced with wire mesh or rebar. 3,000 psi concrete is fine in mild climates, but freeze-thaw regions typically require at least 3,500 psi with 5-7% air entrainment under code in severe freeze-thaw regions (IRC Table R402.2). Including the thickened perimeter edge most garage slabs get, that's 13.75 cubic yards ordered for a 24x24 footprint — versus 10.5 cubic yards for a 4-inch slab meant for passenger cars only.",
+      },
+      {
+        question: "How many bags of concrete would a 24x24 garage slab take?",
+        answer:
+          "About 352 bags of 80-lb ready-mix for just the flat 4-inch field, once you include the standard 10% waste allowance — roughly 14.1 tons of dry mix. The thickened perimeter edge most garage slabs are poured with adds more on top of that. Bags and ready-mix cost about the same around 1 to 1.5 cubic yards, but at the 10.5 to 13.75 cubic yards a garage slab actually needs, a ready-mix truck is clearly cheaper and far less labor than hand-mixing.",
+      },
+      {
+        question: "Does a 24x24 garage slab clear the ready-mix short-load minimum?",
+        answer:
+          "Usually, yes. Most suppliers charge a short-load fee under roughly 3 to 5 cubic yards, with some setting it as high as an 8-yard minimum. A 24x24 slab with its thickened edge included needs 10.5 to 13.75 cubic yards depending on thickness, which clears even the higher minimums in most markets — unlike a small patio or walkway pour, which often doesn't.",
+      },
+    ],
+    relatedCalculators: [
+      { title: "Concrete Slab Volume Calculator", url: "/construction/concrete-slab-volume", icon: "🧱" },
+      { title: "Drywall Area & Sheets Calculator", url: "/construction/drywall-area-sheets", icon: "🏗️" },
+      { title: "Brick Calculator", url: "/construction/brick-calculator", icon: "🧱" },
+    ],
+    seoTitle: "How Much Concrete for a 24x24 Garage Slab?",
+    seoDescription:
+      "How much concrete for a 24x24 garage slab? Order 8 cubic yards for a flat 4-inch slab, or 10.5 yards once you add the thickened edge most garages need.",
+  },
 ];
 
 // ---------------------------------------------------------------------------
