@@ -4618,6 +4618,88 @@ export const blogPosts: BlogPost[] = [
     seoDescription:
       "How much concrete for a 24x24 garage slab? Order 8 cubic yards for a flat 4-inch slab, or 10.5 yards once you add the thickened edge most garages need.",
   },
+  {
+    slug: "used-car-vs-new-car-total-cost-of-ownership-5-years",
+    title: "Used Car vs New Car: Total Cost of Ownership Over 5 Years",
+    excerpt:
+      "A worked five-year comparison of financing, depreciation, insurance, and maintenance shows exactly how much a 3-year-old used car beats an identical new one.",
+    category: "Automotive",
+    date: "2026-12-16",
+    author: "Smart Kit Now Editorial Team",
+    readingMinutes: 6,
+    intro:
+      "Used car vs. new car total cost of ownership comes down to one number: buying the same car three years used instead of new saves about $13,600 over the next five years, once financing, depreciation, insurance, and maintenance are all counted. A new $35,000 car financed with $5,000 down loses almost $16,700 in value and costs roughly $33,900 to own over five years; the identical car bought used at age three for $21,420 costs about $20,300. Most of that gap comes from depreciation, with insurance and loan interest making up the rest — fuel cost is identical either way, since it's the same model.",
+    sections: [
+      {
+        heading: "Used Car vs New Car Total Cost of Ownership: The Numbers",
+        paragraphs: [
+          "Total cost of ownership (TCO) adds up everything a vehicle actually costs you beyond the sticker price: how much value it loses (depreciation), how much interest you pay on the loan, insurance premiums, and maintenance. Fuel is normally part of TCO too, but it drops out of a used-vs-new comparison entirely when it's the same model — identical engine, identical mpg, identical annual mileage mean identical fuel spend either way, so the comparison below is purely financing, depreciation, insurance, and maintenance.",
+          "Here's the full five-year breakdown for a $35,000 sedan bought new with $5,000 down (about 14%) at 6.5% APR, versus the same car bought three years old for $21,420 with $3,000 down (also about 14%) at a 7.5% used-auto rate for a buyer with strong credit:",
+        ],
+        bullets: [
+          "New car — loan interest paid over 5 years: $5,219",
+          "New car — value lost over 5 years: $16,673 (from $35,000 to $18,327)",
+          "New car — insurance over 5 years: $9,000 ($1,800/yr)",
+          "New car — maintenance over 5 years: $3,000 (warranty years cheaper, then pricier)",
+          "New car — total 5-year TCO: $33,892",
+          "Used car — loan interest paid over 5 years: $3,726",
+          "Used car — value lost over 5 years: $6,036 (from $21,420 to $15,384)",
+          "Used car — insurance over 5 years: $7,000 ($1,400/yr)",
+          "Used car — maintenance over 5 years: $3,500 (flat, no warranty cushion)",
+          "Used car — total 5-year TCO: $20,262",
+        ],
+      },
+      {
+        heading: "Why Depreciation Decides the Comparison",
+        paragraphs: [
+          "New cars lose value fastest in their first few years. This example uses a typical mainstream-sedan curve — about 20% in the first year alone, then additional drops that put the car at roughly 32% below MSRP by year two and 38.8% by year three (the exact rate varies by make, model, and mileage). That's why a 3-year-old version of the same $35,000 car sells for around $21,420 — the first owner already absorbed the steepest drop. From that point on, the depreciation curve flattens sharply, which is the whole reason buying used is cheaper on this line item alone.",
+          "Run the same car's value forward five more years from each starting point and the gap is stark. Buying new, the car falls from $35,000 to $18,327 — a $16,673 loss. Buying it already three years old, it falls from $21,420 to $15,384 — only a $6,036 loss, because the back half of a car's life depreciates far more slowly than the front half:",
+        ],
+        bullets: [
+          "New car value: Year 1 $28,000 → Year 2 $23,800 → Year 3 $21,420 → Year 4 $19,706 → Year 5 $18,327",
+          "Used car value (bought at age 3, same ownership years 1-5): $19,706 → $18,327 → $17,227 → $16,194 → $15,384",
+        ],
+      },
+      {
+        heading: "The Financing Math: Smaller Loan, Higher Rate",
+        paragraphs: [
+          "Used-auto loans typically carry a higher APR than new-auto loans because lenders see more risk in an older vehicle. The 7.5% used-car rate used above assumes strong credit — Experian's 2026 automotive finance data puts the average used-auto APR closer to 11.2%, against roughly 6.4% for new. At 7.5%, the higher rate doesn't flip the result, because it's applied to a much smaller principal: $18,420 financed used versus $30,000 financed new (after $3,000 and $5,000 down, about 14% of each price).",
+          "The payment math bears that out at 7.5%: the new loan runs about $587/month and $5,219 in total interest over 60 months, while the used loan runs about $369/month and only $3,726 in total interest — $1,493 less. But at the average 11.2% used rate, the used loan's interest climbs to roughly $5,720 (about $402/month), which is actually higher than the new loan pays. Even then, the used car still wins overall — about $22,256 total 5-year cost versus $33,892 for new, an $11,636 gap — because the $10,637 depreciation advantage ($16,673 vs. $6,036) swamps the financing difference either way.",
+        ],
+      },
+      {
+        heading: "When Buying New Still Wins",
+        paragraphs: [
+          "The math favors used, but not in every situation. A new car comes with a full factory warranty (commonly 3 years/36,000 miles bumper-to-bumper, longer on the powertrain), the latest safety tech, and — when a manufacturer runs a 0% or near-0% promotional APR — financing costs that can undercut even a cheap used loan. If you plan to keep the car 8-10+ years, the cost of that first steep depreciation hit gets spread thin enough that it matters less than reliability and warranty coverage for the whole stretch.",
+          "The practical middle ground many buyers land on is a car between 2 and 4 years old: old enough that the first owner, not you, absorbed most of the steepest depreciation hit, but young enough to still carry some factory warranty or qualify for a certified pre-owned extension. Run your own numbers — your price, your down payment, and your actual quoted rates — through the calculators below before deciding.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How much does buying used instead of new actually save over 5 years?",
+        answer:
+          "In this example, about $13,630 over five years — $20,262 total cost of ownership for the 3-year-old used car versus $33,892 for the new one, or roughly $2,726 per year. Most of the gap is depreciation ($10,637: new loses $16,673 vs. $6,036 used), followed by insurance ($2,000) and loan interest ($1,493 at a top-tier used rate), partly offset by about $500 more in used-car maintenance.",
+      },
+      {
+        question: "Why do used car loans have higher interest rates than new car loans?",
+        answer:
+          "Lenders price used-auto loans higher because older vehicles carry more default and collateral risk — they depreciate unpredictably and are harder to resell if a borrower defaults. Experian puts the 2026 average used-auto APR around 11.2% versus roughly 6.4% for new. At that average rate, a smaller used loan can still cost more in total interest than a larger new-car loan — but the used car typically still wins overall, because its depreciation savings are usually bigger than the financing gap.",
+      },
+      {
+        question: "Does fuel cost change the used vs. new comparison?",
+        answer:
+          "No — when you're comparing the exact same make and model, fuel economy is identical whether the car is new or three years old, so fuel spend cancels out of the comparison completely. The entire $13,630 gap in this example comes from depreciation, financing, insurance, and maintenance, not fuel.",
+      },
+    ],
+    relatedCalculators: [
+      { title: "Total Cost of Ownership (TCO) Calculator", url: "/automotive/tco-total-cost-ownership", icon: "🚙" },
+      { title: "Auto Loan Calculator", url: "/financial/auto-loan", icon: "🚗" },
+    ],
+    seoTitle: "Used Car vs New Car: True 5-Year Ownership Cost",
+    seoDescription:
+      "Used car vs new car total cost of ownership over 5 years: buying 3-year-old used saves about $13,600 once depreciation, interest, and upkeep are all counted.",
+  },
 ];
 
 // ---------------------------------------------------------------------------
