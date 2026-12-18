@@ -4700,6 +4700,79 @@ export const blogPosts: BlogPost[] = [
     seoDescription:
       "Used car vs new car total cost of ownership over 5 years: buying 3-year-old used saves about $13,600 once depreciation, interest, and upkeep are all counted.",
   },
+  {
+    slug: "is-an-ev-cheaper-than-gas-on-a-1200-mile-road-trip",
+    title: "Is an EV Cheaper Than Gas on a 1,200-Mile Road Trip?",
+    excerpt:
+      "An EV isn't always cheaper than gas on a road trip. On public fast chargers it costs about $243 over 1,200 miles versus $129.75 for a 32-mpg gas car — roughly 87% more.",
+    category: "Automotive",
+    date: "2026-12-18",
+    author: "Smart Kit Now Editorial Team",
+    readingMinutes: 7,
+    intro:
+      "Is an EV cheaper than gas on a road trip? Not if you're relying on public fast chargers — it depends entirely on where you charge. On a 1,200-mile road trip, a 32-mpg gas car burns about $129.75 in fuel at today's $3.46-a-gallon national average. An EV that uses 0.30 kWh per mile in mixed driving but needs about 25% more energy per mile at sustained highway speeds needs roughly 450 kWh for the same distance — which costs $243.00 at the $0.54-per-kWh national average DC fast-charging price, or about 87% more than the gas car. The EV only pulls ahead when the trip is short enough to charge mostly at home: on a 300-mile round trip at the $0.18-per-kWh US residential average, the same EV costs about $20.25, roughly 38% less than the $32.44 the gas car burns.",
+    sections: [
+      {
+        heading: "Is an EV cheaper than gas on a road trip? Why the math flips",
+        paragraphs: [
+          "Most EV-vs-gas cost comparisons assume you charge at home, where US residential electricity averaged about $0.18 per kWh in 2026 (EIA). That assumption holds for daily commuting, but it breaks down on a road trip, where you're charging at public DC fast-charging stations instead. Those networks price their electricity well above the home rate — public fast-charging prices in 2026 commonly ran $0.40 to $0.57 per kWh, and industry tracking firm Paren put the national average at about $0.54 per kWh in Q3 2026 (non-Tesla networks averaging about $0.53), roughly 2.5 to 3 times the home rate.",
+          "Highway driving changes both sides of the comparison, and it pushes them in opposite directions. A gas car's highway mpg is often similar to or better than its city rating, since there's no stop-and-go idling — this guide leaves the gas car at its EPA combined rating throughout, which if anything flatters the EV side of the math. An EV's efficiency does the reverse: aerodynamic drag rises sharply with speed, so a vehicle using 0.30 kWh per mile in mixed driving commonly needs around 25% more energy per mile at sustained 70+ mph highway speeds (about 20% fewer miles per kWh), closer to 0.375 kWh per mile. On a road trip, the EV gets less efficient right as its electricity gets more expensive.",
+        ],
+      },
+      {
+        heading: "The worked example: 1,200 miles on fast chargers vs. gas",
+        paragraphs: [
+          "Take a gas car rated at 32 mpg combined, driving 1,200 highway miles. That's 1,200 ÷ 32 = 37.5 gallons. At the $3.46-a-gallon national average (AAA, December 10, 2026), 37.5 × $3.46 = $129.75 in fuel for the entire trip — about 10.8 cents per mile.",
+          "Now take an EV using 0.30 kWh per mile combined, derated by about 25% more energy per mile for highway speeds to 0.375 kWh per mile, for the same 1,200 miles: 1,200 × 0.375 = 450 kWh needed. What that costs depends entirely on where you plug in:",
+        ],
+        bullets: [
+          "Charged at home, $0.18/kWh: 450 × $0.18 = $81.00 (6.75¢/mile) — 38% cheaper than gas",
+          "Tesla Supercharger member rate, $0.396/kWh: 450 × $0.396 = $178.20 (14.85¢/mile) — 37% more than gas",
+          "Lower-priced or off-peak public fast charger, $0.48/kWh: 450 × $0.48 = $216.00 (18.0¢/mile) — 66% more than gas",
+          "Q3 2026 national fast-charging average, $0.54/kWh (Paren): 450 × $0.54 = $243.00 (20.25¢/mile) — 87% more than gas",
+        ],
+      },
+      {
+        heading: "When the EV wins: a trip short enough for home charging",
+        paragraphs: [
+          "Shorten the trip to 300 miles round-trip — short enough to charge the night before you leave and again overnight at your destination on a Level 2 charger, with no highway fast-charging stop needed. The driving itself is still mostly highway, so the same 0.375 kWh-per-mile highway rate applies: the EV needs 300 × 0.375 = 112.5 kWh. At the $0.18-per-kWh home rate, that's 112.5 × $0.18 = $20.25 for the whole trip — about 6.75 cents per mile. The 32-mpg gas car covers the same 300 miles for 300 ÷ 32 = 9.375 gallons, or $32.44. The EV wins by $12.19, about 38% cheaper per mile — the same margin as the home-charging line in the list above, because the charging price is the same; trip length alone doesn't change the percentage.",
+          "The deciding factor isn't trip length by itself — it's what fraction of the energy comes from a home-rate outlet versus a public fast charger. A separate guide on this site modeling a 500-mile trip found EV and gas costs landing much closer together; that comparison applied no highway derate at all, used cheaper $0.42–$0.48-per-kWh fast-charging rates, a thirstier 28-mpg gas car, and pricier $4.00 gas, each of which narrows the gap shown here. The lesson holds either way: run your own mpg, your own gas price, and the charging price you'll actually pay before assuming either vehicle wins.",
+        ],
+      },
+      {
+        heading: "What charging price makes an EV cheaper on a road trip?",
+        paragraphs: [
+          "Given this 32-mpg, $3.46-a-gallon gas car and an EV using 0.375 kWh per mile on the highway, the break-even charging price is $129.75 ÷ 450 kWh ≈ $0.29 per kWh. Pay less than that per kWh on the road and the EV comes out ahead on this specific trip; pay more, and the gas car wins. Since most public DC fast-charging networks price above $0.29 per kWh, gas often wins the pure fuel-cost comparison on long highway trips unless you catch a cheaper regional network, an off-peak rate, or a paid membership discount.",
+          "To check your own numbers: take your gas car's combined or highway mpg (this guide conservatively uses combined throughout) and your region's gas price to get a per-trip gas cost, then take your EV's EPA combined kWh-per-mile figure, add about 25% for highway speeds, and multiply by the fast-charging network's posted per-kWh rate along your actual route — not its discounted membership rate unless you hold that membership. If the EV's total comes in lower, it wins the trip; if not, the gas car does, even though the EV is very likely still cheaper to run day to day on home charging.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is an EV cheaper than a gas car on every road trip?",
+        answer:
+          "No. It depends on how much of the trip's energy comes from home charging versus public fast charging. On a 1,200-mile trip relying on the Q3 2026 national fast-charging average of $0.54 per kWh, this example's EV costs $243.00 versus $129.75 for a 32-mpg gas car. On a 300-mile trip chargeable mostly at home, the same EV costs about $20.25 versus $32.44 for gas. Same car, opposite result — the charging source decides it, not the vehicle type.",
+      },
+      {
+        question: "What fast-charging price would make the EV cheaper on a long road trip?",
+        answer:
+          "In this example — a 32-mpg, $3.46-a-gallon gas car against an EV using 0.375 kWh per mile on the highway — the break-even fast-charging price is about $0.29 per kWh. Below that price the EV wins the trip; above it, which is where most public DC fast chargers were priced in late 2026 (commonly $0.40–$0.57 per kWh, averaging about $0.54 per Paren's Q3 2026 data), the gas car wins on pure fuel cost.",
+      },
+      {
+        question: "Why does highway driving hurt an EV's efficiency but not a gas car's mileage as much?",
+        answer:
+          "Aerodynamic drag increases with the square of speed, and it's the dominant energy cost at 70+ mph for any vehicle. Gas engines are relatively inefficient at low city speeds because of idling and stop-and-go losses, so highway driving is often a wash or an improvement for mpg. EVs have no idling losses to begin with, so there's no offsetting city-driving penalty — highway drag shows up as a straight efficiency hit, commonly adding around 25% to energy use per mile (about 20% fewer miles per kWh) versus the EPA combined rating.",
+      },
+    ],
+    relatedCalculators: [
+      { title: "Trip Fuel Cost Calculator", url: "/automotive/trip-fuel-cost", icon: "⛽" },
+      { title: "ICE vs EV 5-Year Ownership Cost Calculator", url: "/automotive/ice-vs-ev-ownership-cost-5y", icon: "🔌" },
+      { title: "Total Cost of Ownership Calculator", url: "/automotive/tco-total-cost-ownership", icon: "🚙" },
+    ],
+    seoTitle: "Is an EV Cheaper Than Gas on a 1,200-Mile Road Trip?",
+    seoDescription:
+      "Is an EV cheaper than gas on a 1,200-mile road trip? See the real math: fast-charging costs vs. gas, highway efficiency loss, and the break-even point.",
+  },
 ];
 
 // ---------------------------------------------------------------------------
