@@ -4848,6 +4848,82 @@ export const blogPosts: BlogPost[] = [
     seoDescription:
       "How much will $10,000 grow in 20 years at 8% interest? See the exact math: $46,609.57 compounded annually, a 5-to-30-year table, and what contributions add.",
   },
+  {
+    slug: "how-much-concrete-for-a-50-foot-sidewalk",
+    title: "How Much Concrete for a 50-Foot Sidewalk?",
+    excerpt:
+      "A 50-foot sidewalk poured 4 feet wide and 4 inches thick needs 2.72 cubic yards of concrete — 123 bags of 80-lb mix, or a 3-yard ready-mix order that often costs less.",
+    category: "Home & Construction",
+    date: "2026-12-23",
+    author: "Smart Kit Now Editorial Team",
+    readingMinutes: 5,
+    intro:
+      "How much concrete for a 50-foot sidewalk? For a standard run poured 4 feet wide and 4 inches thick, you need about 2.72 cubic yards of concrete — that's 123 bags of 80-lb mix, or a 3-cubic-yard ready-mix delivery. The number comes from 66.7 cubic feet of raw volume (50 ft × 4 ft × 0.333 ft) plus the standard 10% waste allowance. At this size, ready-mix often costs less than bags too, as long as your supplier's short-load fee doesn't eat the savings. This guide shows the full math, the bags-vs-ready-mix breakdown, and the real rule for spacing control joints on a narrow walk.",
+    sections: [
+      {
+        heading: "How much concrete for a 50-foot sidewalk? The volume math",
+        paragraphs: [
+          "Concrete volume is length × width × thickness, with thickness converted to feet. A 50-foot sidewalk poured 4 feet wide and 4 inches thick (4 ÷ 12 = 0.333 ft) comes to 50 × 4 × 0.333 = 66.67 cubic feet. Add the standard 10% waste allowance that covers uneven sub-grade, spillage, and form loss — a common margin for small residential pours — and you get 66.67 × 1.10 = 73.33 cubic feet you actually need to buy.",
+          "Convert to cubic yards by dividing by 27 (there are 27 cubic feet in a cubic yard): 73.33 ÷ 27 = 2.72 cubic yards. That's the number to give a ready-mix supplier. For bags, divide the 73.33 cubic feet by each bag's finished yield — Quikrete's published technical data sheets list 0.60 cubic feet for an 80-lb bag, 0.45 for a 60-lb bag, and 0.30 for a 40-lb bag — and round up: 123 bags of 80-lb mix, 163 bags of 60-lb, or 245 bags of 40-lb.",
+        ],
+      },
+      {
+        heading: "Bags vs. ready-mix at 2.72 cubic yards — does the short-load fee change the answer?",
+        paragraphs: [
+          "On a small pour like a 10x10 patio (about 1.36 cubic yards), bags and ready-mix land close to the same price, because a $50–150 short-load fee cancels ready-mix's lower per-yard cost. A 50-foot sidewalk sits right at the tipping point. Its 2.72 cubic yards would round to a 2.75-yard order, but ordering 3 yards meets the minimum at suppliers that set it there — many set it at 5 yards or higher, so ask before you order.",
+          "Using illustrative 2026 national ranges, 123 bags of 80-lb mix at $5–6 each run $615–738. Three cubic yards of ready-mix at $140–175 per yard run $420–525 with no short-load fee, or $470–675 with one. Without the fee, ready-mix saves roughly $90–318. With it, the result ranges from ready-mix costing about $60 more to saving about $268. Labor usually settles it either way: 123 bags weigh 9,840 lbs, almost 5 tons, and every one has to be hauled and mixed by hand.",
+        ],
+        bullets: [
+          "123 bags of 80-lb mix: $615–738, plus almost 5 tons to haul and mix",
+          "3 cubic yards of ready-mix, no short-load fee: $420–525",
+          "3 cubic yards of ready-mix with a $50–150 short-load fee: $470–675",
+        ],
+      },
+      {
+        heading: "How many control joints does a 50-foot sidewalk need?",
+        paragraphs: [
+          "Concrete shrinks as it cures, and control joints decide where it cracks. Two limits apply. The first is thickness: spacing in feet should be no more than 2 to 3 times the slab thickness in inches, or 8 to 12 feet for a 4-inch slab. The second is panel shape: National Ready Mixed Concrete Association guidance caps a panel's length at 1.5 times its width. On a 4-foot-wide walk that caps spacing at 6 feet, so width, not thickness, sets the answer.",
+          "Spacing joints every 5 feet gives a 50-foot sidewalk 10 panels and 9 control joints. Using the 10-foot spacing the thickness rule alone would allow leaves five 10-foot panels — 2.5 times as long as they are wide, and likely to crack in the middle. Make each joint at least a quarter of the slab's depth, or 1 inch on a 4-inch slab. Tool them during finishing, while the concrete is still workable, or saw-cut them once it is hard enough not to ravel, generally 4 to 12 hours after finishing with a conventional saw.",
+        ],
+      },
+      {
+        heading: "Adjusting the numbers for a different width or thickness",
+        paragraphs: [
+          "Width and thickness both scale the total linearly, so you can resize the estimate without starting over. Keeping the 50-foot length and 4-inch thickness fixed: a narrower 3-foot-wide path needs 2.04 cubic yards (92 bags of 80-lb mix), the 4-foot-wide base case needs 2.72 cubic yards (123 bags), and a wider 5-foot public walkway needs 3.40 cubic yards (153 bags). A narrower walk also tightens the control-joint spacing from the 1.5-times-width rule above: cap it at 4.5 feet for a 3-foot-wide path or 7.5 feet for a 5-foot-wide one.",
+          "Thickness matters just as much. At a fixed 4-foot width, bumping from a 3.5-inch pedestrian-only slab to a 6-inch driveway-apron-rated slab raises the requirement from 2.38 cubic yards (107 bags) to 4.07 cubic yards (184 bags) — a 71% increase, exactly matching the 71% increase in thickness, since volume scales linearly with every dimension.",
+        ],
+        bullets: [
+          "3 ft wide, 4 in thick: 2.04 cubic yards (92 bags of 80-lb mix), joints every ≤4.5 ft",
+          "4 ft wide, 4 in thick: 2.72 cubic yards (123 bags), joints every ≤6 ft — the base case above",
+          "5 ft wide, 4 in thick: 3.40 cubic yards (153 bags), joints every ≤7.5 ft",
+          "4 ft wide, 6 in thick (driveway apron): 4.07 cubic yards (184 bags)",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How many 80-lb bags of concrete do I need for a 50-foot sidewalk?",
+        answer:
+          "123 bags of 80-lb mix for a 50-foot sidewalk poured 4 feet wide and 4 inches thick, once you add the standard 10% waste allowance. That's about 2.72 cubic yards of concrete — or 163 bags if you use 60-lb mix instead, since smaller bags yield less finished concrete per bag.",
+      },
+      {
+        question: "Is ready-mix cheaper than bags for a sidewalk this size?",
+        answer:
+          "Usually, yes. Three cubic yards runs about $420–525 at illustrative 2026 rates, or $470–675 if your supplier adds a short-load fee, versus $615–738 for 123 bags of 80-lb mix. Ask for the supplier's minimum first, because the fee can erase the savings entirely.",
+      },
+      {
+        question: "How far apart should control joints be on a sidewalk?",
+        answer:
+          "About every 5 feet on a 4-foot-wide, 4-inch-thick sidewalk, and no more than 6 feet — panel length should stay within 1.5 times the width. A 50-foot run at 5-foot spacing has 10 panels and 9 joints. Check your city's sidewalk standard if the walk is in the public right-of-way.",
+      },
+    ],
+    relatedCalculators: [
+      { title: "Concrete Slab Volume Calculator", url: "/construction/concrete-slab-volume", icon: "🧱" },
+    ],
+    seoTitle: "How Much Concrete for a 50-Foot Sidewalk?",
+    seoDescription:
+      "Find out how much concrete for a 50-foot sidewalk: 2.72 cubic yards, 123 bags of 80-lb mix, plus the ready-mix cost crossover and control-joint spacing rule.",
+  },
 ];
 
 // ---------------------------------------------------------------------------
