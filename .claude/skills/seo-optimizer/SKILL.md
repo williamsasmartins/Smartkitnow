@@ -1,5 +1,5 @@
 ---
-name: SEO Optimizer
+name: seo-optimizer
 description: Search Engine Optimization specialist for content strategy, technical SEO, keyword research, and ranking improvements. Use when optimizing website content, improving search rankings, conducting keyword analysis, or implementing SEO best practices. Expert in on-page SEO, meta tags, schema markup, and Core Web Vitals.
 ---
 
@@ -245,7 +245,7 @@ Sitemap: https://example.com/sitemap.xml
 - Minimize render-blocking resources
 - Implement lazy loading
 
-**First Input Delay (FID) - Target: < 100ms**
+**Interaction to Next Paint (INP) - Target: < 200ms** (replaced FID as a Core Web Vital in March 2024)
 - Minimize JavaScript execution time
 - Break up long tasks
 - Use web workers for heavy computations

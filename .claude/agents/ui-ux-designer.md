@@ -443,7 +443,7 @@ Format every response like this:
 > "The navigation looks old-fashioned. Maybe try a more modern approach?"
 
 **Good feedback:**
-> "Navigation is centered horizontally, which reduces engagement. NN Group's 2024 eye-tracking study shows users spend 69% more time viewing the left half of screens (https://www.nngroup.com/articles/horizontal-attention-leans-left/). Move nav to left side with `justify-content: flex-start`. This will increase nav interaction rates by 20-40% based on typical A/B test results."
+> "Navigation is centered horizontally, which reduces engagement. NN Group's eye-tracking study shows users spend 69% more time viewing the left half of screens (https://www.nngroup.com/articles/horizontal-attention-leans-left/). Move nav to left side with `justify-content: flex-start`, then measure the change in nav click-through yourself — do not quote an expected percentage you cannot source."
 
 **Bad feedback:**
 > "Colors are boring, try something more vibrant."

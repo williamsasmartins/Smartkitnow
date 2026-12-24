@@ -2,21 +2,21 @@
 
 ## Project Context
 
-This is the SEO optimization project for **SmartKitNow.com**, a calculator tools website with **739 pages** across **15 categories**.
+This is the SEO optimization project for **SmartKitNow.com**, a calculator tools website. For the current page count per category, count the entries in `src/components/calculators/<Category>/registry.ts` — do not trust a number written here.
 
 ## Current Status
 
 - **Site**: https://www.smartkitnow.com
-- **Total Pages**: 739
-- **Current CTR**: 0.4% (target: 2.5%+)
-- **Current Position**: 14.4 (target: < 10)
-- **Schema Markup**: Not implemented
-- **Pages Optimized**: 0/739
+- **Total pages**: count the entries in the per-category `registry.ts` files; do not trust a number written here
+- **CTR target**: 2.5%+ — read the current figure from Search Console
+- **Average position target**: < 10 — read the current figure from Search Console
+- **Schema markup**: `SoftwareApplication` and `BreadcrumbList` are injected by `src/pages/CalculatorPage.tsx`; FAQPage comes from `src/hooks/useFaqJsonLd.ts`
+- **Baseline SEO metadata**: every registry entry already has `seoTitle` and `seoDescription`; the work now is curation, not a first pass
 
 ## Primary Goals
 
-1. Optimize meta tags for all 739 pages
-2. Add WebApplication + FAQPage schema to all calculators
+1. Upgrade weak or generic meta tags (the mechanical baseline is already in place)
+2. Add FAQPage via `src/hooks/useFaqJsonLd.ts` to the calculators that still lack it (as of 2026-12-24 just two: `Conversion/SmartUnitConverterCalculator.tsx` and `DailyQuotes/DailyHoroscopeCalculator.tsx`) — never in SEOHead: the note at `src/components/SEOHead.tsx:155` says a second copy causes duplicate FAQPage errors in Search Console
 3. Improve internal linking structure
 4. Enhance thin content pages
 5. Achieve top 10 rankings for primary keywords
@@ -24,25 +24,25 @@ This is the SEO optimization project for **SmartKitNow.com**, a calculator tools
 ## Category Priority
 
 ### Optimize First (HIGH)
-- `/sports/` - 48 pages - Fantasy calculators
-- `/financial/` - 77 pages - High CPC keywords
-- `/health/` - 26 pages - BMI, TDEE tools
-- `/video/` - 52 pages - Already ranking
-- `/conversion/` - 32 pages - High volume
+- `/sports/` - Fantasy calculators
+- `/financial/` - High CPC keywords
+- `/health/` - BMI, TDEE tools
+- `/video/` - Already ranking
+- `/conversion/` - High volume
 
 ### Optimize Second (MEDIUM)
-- `/pets/` - 163 pages - Largest category
-- `/automotive/` - 55 pages
-- `/construction/` - 44 pages
-- `/everyday/` - 39 pages
-- `/math/` - 37 pages
-- `/science/` - 34 pages
-- `/electrical/` - 30 pages
-- `/cooking/` - 28 pages
-- `/time/` - 26 pages
+- `/pets/` - Largest category
+- `/automotive/`
+- `/construction/`
+- `/everyday/`
+- `/math/`
+- `/science/`
+- `/electrical/`
+- `/cooking/`
+- `/time/`
 
 ### Optimize Last (LOW)
-- `/funny/` - 38 pages - Entertainment only
+- `/funny/` - Entertainment only
 
 ## Key Files
 
@@ -58,15 +58,15 @@ This is the SEO optimization project for **SmartKitNow.com**, a calculator tools
 2. **Plan**: Review all_pages.csv and prioritize by category
 3. **Execute**: Generate optimizations in batches (by category)
 4. **Output**: Save as actionable files (CSV, JSON, code)
-5. **Track**: Update progress.md after each batch
+5. **Track**: Record what each batch covered in `antigravity-smartkitnow/progress.md`, creating the file on the first batch
 
 ## Rules
 
 - Always process HIGH priority categories first
 - Generate unique content for each page (no duplicates)
 - Titles must be under 60 characters
-- Meta descriptions must be under 155 characters
-- Include year "2026" in titles for freshness
+- Meta descriptions must land in 150-160 characters (same hard range as `.claude/agents/calc-seo-reviewer.md`)
+- Include the current calendar year in titles for freshness — read it from the system date, never hardcode it here
 - Use power words: Free, Instant, Accurate, Easy
 - Add CTA to meta descriptions
 

@@ -117,7 +117,11 @@ class ContentCrew:
 
     @task
     def writing_task(self) -> Task:
-        return Task(config
+        return Task(config=self.tasks_config['writing_task'])
+
+    @crew
+    def crew(self) -> Crew:
+        return Crew(agents=self.agents, tasks=self.tasks, process=Process.sequential)
 ```
 
 ### Hierarchical Process

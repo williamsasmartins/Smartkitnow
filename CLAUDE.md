@@ -35,7 +35,7 @@ src/
 ├── App.tsx                    # Router: all routes defined here (lazy imports)
 ├── main.tsx                   # Entry point
 ├── pages/
-│   ├── Index.tsx              # Homepage (large file, ~71KB)
+│   ├── Index.tsx              # Homepage
 │   ├── CalculatorPage.tsx     # Generic wrapper for all calculators via REGISTRY
 │   ├── CategoryIndex.tsx      # Fallback category page (catches /:category)
 │   ├── categories/            # 16 explicit category pages (FinancialCategory, HealthCategory, …)
@@ -45,6 +45,8 @@ src/
 │   ├── SmartTipsSubCategory.tsx
 │   ├── SmartTipDetail.tsx
 │   ├── DailyQuotesPage.tsx    # Daily quotes + horoscope
+│   ├── BlogIndex.tsx          # Blog hub
+│   ├── BlogPost.tsx           # Individual post renderer
 │   └── Search.tsx / About.tsx / NotFound.tsx / Privacy.tsx / Terms.tsx / Cookies.tsx
 ├── components/
 │   ├── Header.tsx             # Top nav with search, theme toggle, category menu
@@ -56,16 +58,17 @@ src/
 │   ├── calculators/           # Feature calculators by category
 │   │   ├── Financial/ Health/ Math/ Conversion/ …(20 folders, one per category)
 │   ├── ui/                    # shadcn/ui base components (Button, Card, Input…)
-│   ├── seo/                   # JsonLd.tsx, SEO.tsx
+│   ├── seo/                   # JsonLd.tsx
 │   ├── home/                  # Homepage-specific sections
 │   └── games/ cards/ layouts/ forms/ common/ ads/ share/ templates/ theme/
 ├── data/
-│   ├── calculatorRegistry.ts  # ⚠️ MASTER REGISTRY (~313KB, 7030 lines) — single source of truth
+│   ├── calculatorRegistry.ts  # Types, FRIENDLY_TITLES, categoryIcon()/getEntry()/calcLink(); imports the 17 per-category registries into REGISTRY. Entries live in src/components/calculators/<Category>/registry.ts
 │   ├── categoryMeta.ts        # Category metadata (titles, descriptions)
 │   ├── categorySections.ts    # Sections config per category page
 │   ├── gameRegistry.tsx       # All games definitions
-│   ├── gamesRegistry.ts       # Game slugs/metadata
+│   ├── gameSlugs.ts / gameContent.ts   # Game slugs + per-game copy
 │   ├── smartTipsData.ts       # All smart tips content (~156KB)
+│   ├── blogData.ts            # All blog posts (~333KB) — see Large Files below
 │   ├── mathCatalog.tsx / mathSubcatalog.tsx
 │   └── crossLinks.ts / recommendedResources.ts
 ├── hooks/
@@ -92,6 +95,9 @@ src/
 ├── /games
 │   └── /games/:slug  → GamePlayerPage
 │
+├── /blog
+│   └── /blog/:slug  → BlogPost
+│
 ├── /smart-tips
 │   ├── /smart-tips/:subcategory
 │   └── /smart-tip/:slug  → SmartTipDetail
@@ -103,7 +109,10 @@ src/
 ├── CATEGORY INDEX PAGES (explicit routes):
 │   /financial | /health | /cooking | /conversion | /math | /science
 │   /time | /pets | /automotive | /construction | /electrical
-│   /everyday | /sports | /funny | /video | /marketing
+│   /everyday | /sports | /video | /marketing
+│   NOTE: src/pages/categories/FunnyCategory.tsx exists but is NOT imported or
+│   routed in App.tsx, so /funny falls through to the generic CategoryIndex.
+│   Editing FunnyCategory.tsx has no effect until a route is added.
 │
 ├── CALCULATOR ROUTES (generated from REGISTRY):
 │   /:category/:slug              ← urlStyle: "flat" (most calculators)
@@ -143,7 +152,7 @@ export interface CalculatorEntry {
 - **URL generation:** `calcLink(entry)` → `/category/slug` (flat) or `/category/subcategory/slug` (nested)
 - **Access:** `getEntry(slug)` finds an entry by slug or alias
 - **`REGISTRY`** = exported array used in App.tsx to generate all routes
-- **Adding a new calculator:** append entry to `calculatorRegistry` array + create component in `src/components/calculators/<Category>/`
+- **Adding a new calculator:** append the entry to `src/components/calculators/<Category>/registry.ts` + create the component in the same folder
 
 ---
 
@@ -153,8 +162,9 @@ These files are huge and reading them completely burns a large amount of tokens 
 
 | File | Size | Rule |
 |---|---|---|
-| `src/data/calculatorRegistry.ts` | ~313KB / 7030 lines | Never `Read` the whole file. First `Grep` for the specific `slug`, category, or a similar existing entry to find the line number, then `Read` with `offset`/`limit` around just that range (~30-50 lines of context is enough). Same approach for edits — `Edit` with a narrow, unique `old_string`, not a full-file rewrite. |
+| `src/components/calculators/<Category>/registry.ts` | up to ~140KB / ~1950 lines (`Pets/`; `Financial/` ~64KB) | Never `Read` a whole category registry. First `Grep` for the specific `slug`, category, or a similar existing entry to find the line number, then `Read` with `offset`/`limit` around just that range (~30-50 lines of context is enough). Same approach for edits — `Edit` with a narrow, unique `old_string`, not a full-file rewrite. |
 | `src/data/smartTipsData.ts` | ~156KB | Same rule: `Grep` first for the relevant slug/section, then targeted `Read`/`Edit`. |
+| `src/data/blogData.ts` | ~333KB / 3000 lines | Same rule, and the largest data file in the project. Every blog post lives here, so it grows by ~75 lines per post: `Grep` for the post slug, then `Read` that range. Append a new post with a narrow `Edit`, never a full-file rewrite. |
 
 If a task genuinely requires understanding the whole registry structure (e.g., auditing all entries, bulk find-and-replace across all categories), it's fine to say so explicitly and read it in chunks — but this should be the exception, not the default first move.
 
@@ -172,10 +182,10 @@ If a task genuinely requires understanding the whole registry structure (e.g., a
 - Each calculator is a self-contained component in `src/components/calculators/<Category>/`
 - Must have a `default` export (React component)
 - Wrap with `CalculatorVerticalLayout` from `@/components/layouts/` (controls padding/spacing)
-- Register in `calculatorRegistry.ts` to make it accessible
+- Register in that category's `src/components/calculators/<Category>/registry.ts` to make it accessible
 
 ### SEO (Mandatory on every calculator)
-- `CalculatorPage.tsx` automatically injects: `BreadcrumbList`, `SoftwareApplication`, `HowTo` JSON-LD
+- `CalculatorPage.tsx` automatically injects: `BreadcrumbList` and `SoftwareApplication` JSON-LD
 - Use `SEOHead` component for custom `<title>` and `<meta description>`
 - Canonical URL: always `https://www.smartkitnow.com/category/slug`
 
@@ -291,7 +301,7 @@ export default function ExampleCalculator() {
 
 **Add a new calculator:**
 1. Create `src/components/calculators/<Category>/<Name>Calculator.tsx`
-2. Add entry to `calculatorRegistry.ts` with `loader`, `slug`, `category`, `urlStyle: "flat"`
+2. Add the entry to `src/components/calculators/<Category>/registry.ts` with `loader`, `slug`, `category`, `urlStyle: "flat"`
 3. Run `npm run dev` — route auto-appears
 
 **Add a new category:**

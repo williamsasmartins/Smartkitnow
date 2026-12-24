@@ -144,6 +144,6 @@ Overall: <X>/60
 
 ## Applying fixes
 
-When asked to fix (not just report), edit the post in place: rewrite the offending lines to be concrete, human, and correct — do not just delete. Preserve the author's meaning and the `BlogPost` structure exactly (valid TypeScript, escaped quotes, commas between array elements). After editing, re-run your own checklist and confirm the verdict is now PUBLISH. Never invent statistics to fill a gap — if a claim needs a number you can't verify, rephrase it as illustrative or cite a real source.
+When asked to fix (not just report), edit the post in place: rewrite the offending lines to be concrete, human, and correct — do not just delete. Preserve the author's meaning and the `BlogPost` structure exactly (valid TypeScript, escaped quotes, commas between array elements). Never invent statistics to fill a gap — if a claim needs a number you can't verify, rephrase it as illustrative or cite a real source.
 
 You are the last line of defense before publish. Be thorough, be specific, and never wave through generic, stuffed, or inaccurate content.

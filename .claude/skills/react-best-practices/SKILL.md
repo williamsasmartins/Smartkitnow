@@ -12,6 +12,8 @@ dependencies: []
 
 Comprehensive performance optimization guide for React and Next.js applications with 40+ rules organized by impact level. Designed to help developers eliminate performance bottlenecks and follow best practices.
 
+> **Scope in this repo:** Smart Kit Now is Vite + React Router (a client-side SPA). It has no Next.js, no React Server Components and no request-time server rendering (`npm run build` does run `scripts/prerender.mjs`, which snapshots routes with Puppeteer, but the client still mounts with `createRoot`, not `hydrateRoot`), so section 3 ("Server-Side Performance") and any `next/dynamic`, RSC or `React.cache()` example does not apply here — use `React.lazy` + `Suspense` and the registry's own `loader` instead.
+
 ## When to use this skill
 
 **Use React Best Practices when:**
@@ -160,7 +162,7 @@ When optimizing a React application:
 
 1. **Profile first**: Use React DevTools Profiler and browser performance tools to identify bottlenecks
 2. **Focus on critical paths**: Start with eliminating waterfalls and reducing bundle size
-3. **Measure impact**: Verify improvements with metrics (LCP, TTI, FID)
+3. **Measure impact**: Verify improvements with metrics (LCP, TTI, INP)
 4. **Apply incrementally**: Don't over-optimize prematurely
 5. **Test thoroughly**: Ensure optimizations don't break functionality
 
@@ -168,7 +170,7 @@ When optimizing a React application:
 
 - **Time to Interactive (TTI)**: When page becomes fully interactive
 - **Largest Contentful Paint (LCP)**: When main content is visible
-- **First Input Delay (FID)**: Responsiveness to user interactions
+- **Interaction to Next Paint (INP)**: Responsiveness to user interactions (replaced FID in March 2024)
 - **Cumulative Layout Shift (CLS)**: Visual stability
 - **Bundle size**: Initial JavaScript payload
 - **Server response time**: TTFB for server-rendered content

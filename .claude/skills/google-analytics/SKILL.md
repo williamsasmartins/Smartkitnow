@@ -31,7 +31,7 @@ GOOGLE_APPLICATION_CREDENTIALS=/path/to/service-account-key.json
 
 ```bash
 # Option 1: Install from requirements file (recommended)
-pip install -r cli-tool/components/skills/analytics/google-analytics/requirements.txt
+pip install -r .claude/skills/google-analytics/requirements.txt
 
 # Option 2: Install individually
 pip install google-analytics-data python-dotenv pandas
