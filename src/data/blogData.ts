@@ -4924,6 +4924,79 @@ export const blogPosts: BlogPost[] = [
     seoDescription:
       "Find out how much concrete for a 50-foot sidewalk: 2.72 cubic yards, 123 bags of 80-lb mix, plus the ready-mix cost crossover and control-joint spacing rule.",
   },
+  {
+    slug: "how-much-does-an-extra-200-a-month-save-on-a-mortgage",
+    title: "How Much Does an Extra $200 a Month Save on a Mortgage?",
+    excerpt:
+      "An extra $200 a month on a $300,000, 6.75% mortgage pays it off 7 years early and saves $109,928 in interest for $55,200 paid in. Here's the full math, plus $50-$500 comparisons.",
+    category: "Personal Finance",
+    date: "2026-12-25",
+    author: "Smart Kit Now Editorial Team",
+    readingMinutes: 8,
+    intro:
+      "Paying an extra $200 a month on a $300,000 mortgage at 6.75% over 30 years cuts the loan down to about 23 years — 7 years sooner than scheduled — and saves roughly $109,928 in interest. Getting there costs you an extra $55,200 total, which means every extra dollar you pay avoids about $1.99 in interest over the life of the loan, with zero market risk. This guide runs the full amortization math behind that number, shows why starting early matters more than people expect, and compares $50, $100, $300, and $500 extra payments side by side.",
+    sections: [
+      {
+        heading: "How much does an extra $200 a month save on a mortgage? The core math",
+        paragraphs: [
+          "Start with the baseline: a $300,000 loan at a 6.75% fixed rate over 30 years (an illustrative rate for this example, not a current market average or lender quote — at a higher rate, the same $200 extra saves even more) carries a standard principal-and-interest payment of $1,945.79 a month. Pay exactly that for all 360 scheduled payments and you hand over $400,486 in interest over the life of the loan — more than the amount you borrowed.",
+          "Add $200 a month on top, so you're paying $2,145.79 every month instead, and the loan is fully paid off in 276 months — 23 years flat, 7 years sooner. Total interest drops to about $290,558, a savings of $109,928. You paid an extra $55,200 to get there ($200 x 276 months), so the $200-a-month habit returns $1.99 in interest savings for every $1 of extra principal — a guaranteed, risk-free return, because it comes from debt you no longer owe interest on rather than from a market that can go down.",
+        ],
+      },
+      {
+        heading: "Why extra principal does more work early in the loan",
+        paragraphs: [
+          "Mortgage interest is charged only on the balance you still owe, and in the early years almost the entire payment is interest. On this loan, the very first payment of $1,945.79 is $1,687.50 interest and just $258.29 principal — interest eats 87% of the payment. Every dollar of extra principal you pay shrinks next month's balance, which shrinks next month's interest charge, which means a slightly bigger share of every future minimum payment goes to principal too. The effect compounds for as long as the loan has left to run.",
+          "That window is why timing changes the payoff dramatically. Starting the extra $200 a month from payment one saves $109,928 in interest, as shown above. Wait 10 years and then start the same $200-a-month habit, and by then the balance has already fallen to about $255,903 through ordinary payments — the loan finishes in 319 months instead of 360 (3 years 5 months sooner), and total interest saved is only about $41,917. The late starter also pays in less extra total ($39,800 across 199 months, versus $55,200 across 276 months for the early starter) — but that smaller outlay doesn't explain the gap. Each extra dollar paid late only avoids about $1.05 in interest, versus $1.99 for each dollar paid from day one, because the later dollars have fewer years of interest left to cancel out.",
+        ],
+      },
+      {
+        heading: "Extra $50, $100, $200, $300, or $500 a month: side-by-side comparison",
+        paragraphs: [
+          "The $200-a-month case isn't a special number — the same amortization math applies to any extra payment on this $300,000, 6.75%, 30-year loan, and the pattern holds: bigger extra payments save more total interest in absolute dollars, but the return per extra dollar paid shrinks as the payment grows, because the loan finishes faster and leaves less remaining interest for the extra money to erase.",
+          "Here is every tier run through the same amortization schedule, each measured against the 360-month, $400,486-interest baseline. The $1,945.79 base payment is principal and interest only — taxes, insurance, and PMI add to it separately — and extra paid in rounds the final, partial month up to a full extra payment:",
+        ],
+        bullets: [
+          "+$50/month: payoff in 333 months (27y9m) — 2y3m sooner. Interest saved: $35,934. Extra paid in: $16,650. Return: $2.16 saved per $1.",
+          "+$100/month: payoff in 311 months (25y11m) — 4y1m sooner. Interest saved: $65,076. Extra paid in: $31,100. Return: $2.09 saved per $1.",
+          "+$200/month: payoff in 276 months (23y0m) — 7y0m sooner. Interest saved: $109,928. Extra paid in: $55,200. Return: $1.99 saved per $1.",
+          "+$300/month: payoff in 249 months (20y9m) — 9y3m sooner. Interest saved: $143,193. Extra paid in: $74,700. Return: $1.92 saved per $1.",
+          "+$500/month: payoff in 209 months (17y5m) — 12y7m sooner. Interest saved: $189,871. Extra paid in: $104,500. Return: $1.82 saved per $1.",
+        ],
+      },
+      {
+        heading: "Is it better to pay extra on the mortgage or invest the $200 instead?",
+        paragraphs: [
+          "Paying extra principal is mathematically the same as earning a guaranteed 6.75% annual return on that money, because every dollar you prepay is a dollar that stops accruing interest at that rate. If you itemize deductions and deduct mortgage interest, the real guaranteed return is somewhat below 6.75%, since part of that interest would have reduced your tax bill anyway — but for most homeowners taking the standard deduction, the comparison is a straight one: would an alternative use of that $200 a month reliably outperform 6.75% a year, after taxes and fees, with a risk level you're comfortable with?",
+          "If the honest answer is no, or you're not sure, prepaying the mortgage is the safer choice — the return is locked in at your loan's rate, with no market volatility. If you'd rather keep the flexibility of liquid savings or believe you can clear that bar elsewhere, run the comparison with the compound interest calculator below using your actual expected return. Before committing extra dollars either way, build a cash emergency fund, pay off any higher-rate debt first, and check your loan note for a prepayment penalty; also note that getting money back out of home equity later means selling, refinancing, or taking out a home equity loan or HELOC, not withdrawing it like a savings account.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Does it matter when I start making the extra $200 payment?",
+        answer:
+          "A lot. Starting on payment one saves $109,928 in interest and finishes the loan 7 years early, on the $300,000/6.75%/30-year example above. Wait 10 years to start the same $200-a-month extra payment and you only save about $41,917 and finish 3 years 5 months early, because about $189,400 of the loan's interest (47%) has already been paid by then and can't be recovered, and the balance has already fallen to around $255,903. The earlier you start, the more years of interest the extra money gets to cancel out.",
+      },
+      {
+        question: "How do I make sure my extra $200 actually reduces the loan balance?",
+        answer:
+          "Mark it as an additional principal payment every time, either through your servicer's online portal (most have a separate field for it) or a note with a mailed check. If you don't specify, some servicers hold the extra as unapplied funds or apply it to next month's payment instead of today's principal, which doesn't shorten your loan at all. The Consumer Financial Protection Bureau advises checking that your loan allows extra payments and making sure they are applied to principal rather than interest; putting that instruction to your servicer in writing also gives you a record if a payment is misapplied. Check your next statement to confirm the balance dropped by more than the scheduled amortization would predict.",
+      },
+      {
+        question: "Is $200 extra a month actually enough to matter on a big loan?",
+        answer:
+          "Yes — on a $300,000, 6.75%, 30-year mortgage it's a $109,928 interest saving and 7 fewer years of payments for $55,200 paid in, a $1.99 return per extra dollar. Even $50 extra a month saves $35,934 over the life of the loan for $16,650 paid in — a $2.16 return per dollar, the highest return of any tier here, because the smallest extra payments stretch their compounding effect over the most remaining years.",
+      },
+    ],
+    relatedCalculators: [
+      { title: "Mortgage Payment & Amortization Calculator", url: "/financial/mortgage-amortization", icon: "🏠" },
+      { title: "Compound Interest Calculator", url: "/financial/compound-interest", icon: "📈" },
+    ],
+    seoTitle: "How Much Does an Extra $200 a Month Save on a Mortgage?",
+    seoDescription:
+      "See exactly how much an extra $200 a month saves on a $300,000, 6.75% mortgage — 7 years off the loan and $109,928 in interest, plus $50-$500 comparisons.",
+  },
 ];
 
 // ---------------------------------------------------------------------------
