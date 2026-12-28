@@ -197,20 +197,28 @@ export default function EditorialPolicy() {
             </CardHeader>
             <CardContent className="space-y-3 text-foreground/90">
               <p>
-                Alongside the calculators we publish 16 long-form blog articles, 132 practical
-                smart-tip guides, and answered questions on nearly every calculator page. All of it
-                is written in-house by the Smart Kit Now editorial team &mdash; the same people who
-                build and check the tools &mdash; and credited as such on every post.
+                Alongside the calculators we publish a long-form blog, 120 practical smart-tip
+                guides, and answered questions on nearly every calculator page. Every blog post
+                carries a byline that links back to this page, so you can always see which process
+                produced what you are reading.
               </p>
               <p>
-                Drafts are written by whoever implemented the relevant math, then reviewed by a
-                second person against three tests: every factual claim traces to a named source,
-                every number in a worked example recomputes correctly, and nothing in the piece
-                gives advice we are not qualified to give. Where drafting tools assist with
-                structure or phrasing, a person still recomputes every figure and verifies every
-                citation before publication; nothing goes live unread. When a source is revised
-                &mdash; a new IRS mileage rate, an updated NEC table, a revised feeding guideline
-                &mdash; we update the affected pages rather than leaving stale figures in place.
+                Blog drafts are produced by an automated editorial process that the Smart Kit Now
+                team built and supervises. It recomputes every figure in a worked example before
+                the sentence around that figure is written, and it must cite a source it has
+                actually opened for any claim it did not compute itself. Each draft is then
+                audited against a fixed checklist &mdash; does it answer the question it targets, does every number recompute, is there original
+                value beyond the generic top result, is every source real and load-bearing &mdash;
+                and a draft that fails any of those is rewritten until it passes.
+              </p>
+              <p>
+                From 29 December 2026 onward, no post publishes itself: every draft is opened as
+                a pull request and a person at Smart Kit Now reviews and approves it before it
+                reaches the site. Posts published before that date went out under an earlier
+                process, without an individual sign-off or a published source list; we are working
+                back through them. When a source is revised &mdash; a new IRS mileage rate, an
+                updated NEC table, a revised feeding guideline &mdash; we update the affected pages
+                and show the revision date on the post rather than leaving stale figures in place.
               </p>
             </CardContent>
           </Card>

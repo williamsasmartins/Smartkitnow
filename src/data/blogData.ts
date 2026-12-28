@@ -28,6 +28,42 @@ export interface BlogFaq {
   answer: string;
 }
 
+/** One plotted series. `values` lines up index-for-index with `BlogChart.categories`. */
+export interface BlogChartSeries {
+  name: string;
+  values: number[];
+}
+
+/**
+ * A chart drawn from the post's OWN worked numbers — not decoration.
+ * This is the post's required visual: it must plot figures that also appear in
+ * the body copy, so a reader can check the chart against the text.
+ */
+export interface BlogChart {
+  type: "bar" | "line";
+  title: string;
+  /** Plain-language description of what the chart shows. Used as the accessible
+   *  summary (alt text) and rendered as the visible caption. */
+  caption: string;
+  /** X-axis labels. */
+  categories: string[];
+  series: BlogChartSeries[];
+  xLabel?: string;
+  yLabel?: string;
+  /** Unit decoration for values, e.g. prefix "$" or suffix " kg". */
+  valuePrefix?: string;
+  valueSuffix?: string;
+}
+
+/** A verifiable reference. Required on YMYL posts (money, health). */
+export interface BlogSource {
+  title: string;
+  /** Full URL. Must have been opened and must support a claim made in the post. */
+  url: string;
+  /** What this source backs, e.g. "2026 IRS standard mileage rate". */
+  note?: string;
+}
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -49,6 +85,16 @@ export interface BlogPost {
   /** Optional SEO overrides; fall back to title/excerpt when absent. */
   seoTitle?: string;
   seoDescription?: string;
+  /** ISO date of the last substantive revision. Drives the visible "Updated"
+   *  line and `dateModified` in the Article schema. Omit when never revised. */
+  updated?: string;
+  /** The post's visual, plotted from its own numbers. Required on new posts —
+   *  enforced by the blog-seo-reviewer gate, not by the type, so the posts
+   *  written before this field existed still compile. */
+  chart?: BlogChart;
+  /** Verifiable references. Required on YMYL posts (Personal Finance,
+   *  Health & Fitness); same caveat as `chart`. */
+  sources?: BlogSource[];
 }
 
 export const blogPosts: BlogPost[] = [

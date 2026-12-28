@@ -1,12 +1,27 @@
 import { Link, useParams, Navigate } from "react-router-dom";
-import { Clock, Calendar, ArrowLeft, ArrowRight, Calculator } from "lucide-react";
+import { Clock, Calendar, ArrowLeft, ArrowRight, Calculator, PenLine, RefreshCw } from "lucide-react";
 import AdRailLayout from "@/components/layouts/AdRailLayout";
 import SEOHead from "@/components/SEOHead";
 import JsonLd from "@/components/seo/JsonLd";
 import { Card } from "@/components/ui/card";
+import BlogPostChart from "@/components/blog/BlogPostChart";
 import { getPostBySlug, getRelatedPosts } from "@/data/blogData";
 
 const ORIGIN = "https://www.smartkitnow.com";
+
+/**
+ * Standing notice per category, keyed on `category` so that posts written
+ * before this existed are covered too. Money and health are YMYL topics: the
+ * post explains the arithmetic, it does not advise the reader.
+ */
+const CATEGORY_DISCLAIMER: Record<string, string> = {
+  "Personal Finance":
+    "This article explains how the calculation works, using figures you can check. It is general information, not financial advice, and it cannot account for your own rates, fees, taxes, or circumstances. Confirm the terms with your lender or a licensed adviser before acting on a number.",
+  "Health & Fitness":
+    "This article explains how the calculation works, using figures you can check. It is general information, not medical advice, and formulas that fit a population do not describe every individual. Talk to a clinician before changing how you eat, train, or treat a condition.",
+  "Home & Construction":
+    "Quantities here are estimates from standard dimensions and typical waste factors. Verify against your local building code and your supplier\u2019s product specs before ordering material or building.",
+};
 
 function formatDate(iso: string): string {
   const d = new Date(`${iso}T00:00:00`);
@@ -24,6 +39,7 @@ export default function BlogPost() {
 
   const related = getRelatedPosts(post.slug);
   const canonical = `${ORIGIN}/blog/${post.slug}`;
+  const disclaimer = CATEGORY_DISCLAIMER[post.category];
 
   const articleJsonLd = {
     "@context": "https://schema.org",
@@ -31,7 +47,7 @@ export default function BlogPost() {
     headline: post.title,
     description: post.excerpt,
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.updated ?? post.date,
     author: { "@type": "Organization", name: post.author },
     publisher: {
       "@type": "Organization",
@@ -91,6 +107,22 @@ export default function BlogPost() {
                   <Clock className="h-3.5 w-3.5" />
                   {post.readingMinutes} min read
                 </span>
+                {post.updated && post.updated !== post.date && (
+                  <span className="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+                    <RefreshCw className="h-3.5 w-3.5" />
+                    Updated {formatDate(post.updated)}
+                  </span>
+                )}
+                <span className="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+                  <PenLine className="h-3.5 w-3.5" />
+                  <span>By</span>
+                  <Link
+                    to="/editorial-policy"
+                    className="font-medium text-blue-600 hover:underline dark:text-blue-400"
+                  >
+                    {post.author}
+                  </Link>
+                </span>
               </div>
               <h1 className="text-4xl font-bold mb-4 text-slate-900 dark:text-white leading-tight">
                 {post.title}
@@ -102,6 +134,10 @@ export default function BlogPost() {
           <article className="space-y-8 mb-16">
             {/* Intro */}
             <p className="text-lg leading-relaxed text-slate-700 dark:text-slate-300">{post.intro}</p>
+
+            {/* The post's own numbers, plotted. See BlogPostChart for why this
+                stands in for a stock image. */}
+            {post.chart && <BlogPostChart chart={post.chart} />}
 
             {/* Body sections */}
             {post.sections.map((section, idx) => (
@@ -166,6 +202,38 @@ export default function BlogPost() {
                   </div>
                 ))}
               </section>
+            )}
+
+            {/* Sources — required on YMYL posts; every URL is one the writer
+                opened and that backs a claim made above. */}
+            {post.sources && post.sources.length > 0 && (
+              <section className="space-y-3">
+                <h2 className="text-2xl font-semibold text-slate-900 dark:text-white">Sources</h2>
+                <ul className="list-disc space-y-2 pl-6 text-slate-700 dark:text-slate-300">
+                  {post.sources.map((source) => (
+                    <li key={source.url}>
+                      <a
+                        href={source.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-medium text-blue-600 hover:underline dark:text-blue-400"
+                      >
+                        {source.title}
+                      </a>
+                      {source.note && (
+                        <span className="text-slate-500 dark:text-slate-400"> — {source.note}</span>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+
+            {/* Standing notice for the post's topic. */}
+            {disclaimer && (
+              <p className="rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm leading-relaxed text-slate-600 dark:border-slate-800 dark:bg-slate-900/60 dark:text-slate-400">
+                {disclaimer}
+              </p>
             )}
 
             {/* Related posts */}
