@@ -4997,6 +4997,80 @@ export const blogPosts: BlogPost[] = [
     seoDescription:
       "See exactly how much an extra $200 a month saves on a $300,000, 6.75% mortgage — 7 years off the loan and $109,928 in interest, plus $50-$500 comparisons.",
   },
+  {
+    slug: "bmi-says-overweight-but-body-fat-is-normal",
+    title: "BMI Says Overweight But Body Fat Is Normal? Here's Why",
+    excerpt:
+      "A 6'1\", 220-pound man scores a BMI of 29.0 (\"overweight\") while his tape-measured body fat is 14.2% (\"fitness\"). Here's the math behind why muscle throws BMI off — and the reverse case too.",
+    category: "Health & Fitness",
+    date: "2026-12-28",
+    author: "Smart Kit Now Editorial Team",
+    readingMinutes: 8,
+    intro:
+      "If BMI says overweight but body fat is normal, the usual reason is muscle: the two numbers measure different things. A 6'1\", 220-pound man with a 34-inch waist and 16-inch neck scores a BMI of 29.0 — one point from \"obese\" on the standard scale — while his tape-measured body fat comes out to 14.2%, which lands in the \"fitness\" category, one point from \"athlete.\" BMI only divides weight by height squared, so it cannot tell muscle from fat; body fat percentage estimates composition itself, which is why a muscular build throws the two numbers in opposite directions.",
+    sections: [
+      {
+        heading: "BMI says overweight but body fat is normal: the muscular-build example",
+        paragraphs: [
+          "BMI is weight in pounds times 703, divided by height in inches squared — no input for muscle, frame, or body composition anywhere in the formula. Plug in 220 lb and 73 inches (6'1\") and the math is 703 × 220 ÷ 5,329 = 29.0, which falls in the \"overweight\" band on the CDC's adult scale: underweight under 18.5, normal 18.5–24.9, overweight 25–29.9, obese 30 and up. He is 1.0 point from crossing into \"obese.\"",
+          "Body fat percentage uses a circumference formula instead. The tape-measure method for men is 86.010 × log10(waist − neck) − 70.041 × log10(height) + 36.76, all in inches. For the same person — 34-inch waist, 16-inch neck, 73 inches tall — that's 86.010 × log10(18) − 70.041 × log10(73) + 36.76 = 14.2%. On the standard men's body-fat chart (essential fat 2–5%, athletes 6–13%, fitness 14–17%, acceptable 18–24%, obese 25%+), 14.2% sits in \"fitness,\" one point from \"athlete\" — the opposite end of the health spectrum from where his BMI places him.",
+        ],
+      },
+      {
+        heading: "What \"fixing\" this BMI would actually cost him",
+        paragraphs: [
+          "At 220 lb and 14.2% body fat, this man is carrying about 31.2 lb of fat (220 × 0.142) and roughly 188.8 lb of lean mass — muscle, bone, organs, water. To pull his BMI down to 24.9, the top of the \"normal\" range, at 73 inches tall he would need to weigh 188.75 lb (24.9 × 73² ÷ 703). That means losing 31.25 lb — almost exactly equal to his entire current fat mass of 31.2 lb.",
+          "In practice, satisfying BMI's \"normal\" category would require him to drop close to 0% body fat, which isn't achievable or healthy — men need roughly 2–5% essential fat just for hormone production and organ protection. Any real version of that 31-lb loss would have to come substantially from muscle, cutting his strength and metabolic rate without improving his actual health risk, because his fat mass was already in a healthy range to begin with. That's the core failure of BMI for muscular people: it treats a pound of muscle and a pound of fat as identical.",
+        ],
+      },
+      {
+        heading: "The reverse case: normal BMI, high body fat (\"skinny-fat\")",
+        paragraphs: [
+          "The mismatch runs both directions. A 5'6\", 142-pound man with a 38-inch waist and 15-inch neck has a BMI of 22.9 (703 × 142 ÷ 66²) — comfortably inside the \"normal\" 18.5–24.9 range. But his tape-measured body fat is 86.010 × log10(23) − 70.041 × log10(66) + 36.76 = 26.4%, which lands in the \"obese\" category (25%+ for men) on the exact same chart that called the muscular man \"fitness\" level.",
+          "Lined up side by side, the two cases show why neither number alone tells the whole story:",
+        ],
+        bullets: [
+          "Muscular build: 220 lb, 6'1\", 34\" waist, 16\" neck → BMI 29.0 (overweight) / Body fat 14.2% (fitness)",
+          "Skinny-fat build: 142 lb, 5'6\", 38\" waist, 15\" neck → BMI 22.9 (normal) / Body fat 26.4% (obese)",
+          "BMI categories (all adults): Underweight under 18.5, Normal 18.5-24.9, Overweight 25-29.9, Obese 30+",
+          "Body fat % categories, men: Essential 2-5%, Athletes 6-13%, Fitness 14-17%, Acceptable 18-24%, Obese 25%+",
+          "Body fat % categories, women: Essential 10-13%, Athletes 14-20%, Fitness 21-24%, Acceptable 25-31%, Obese 32%+",
+        ],
+      },
+      {
+        heading: "Which number should you actually trust?",
+        paragraphs: [
+          "BMI was built as a population-level screening tool, not an individual diagnosis. Across large groups it correlates reasonably well with health risk, which is why it's still used as a first-pass flag. Its blind spot is that it can't distinguish 15 lb of muscle from 15 lb of fat, so it systematically misreads athletes, bodybuilders, and anyone more muscular than average toward \"overweight\" or \"obese\" — and it misses \"skinny-fat\" profiles, lower muscle with a higher fat percentage, that land in its \"normal\" range anyway.",
+          "Body fat percentage measures what actually drives health risk — how much of your weight is fat versus lean tissue — which makes it the better number when BMI and the mirror disagree. The at-home tape method is less precise than a DEXA scan, but consistent enough to track trends if you measure the same way every time; lean mass also drives your resting calorie burn, so a body fat and TDEE reading together explain a lot that BMI alone can't. The practical rule: if you're visibly muscular and BMI reads \"overweight\" or \"obese\" while body fat reads 17% or under for men (24% or under for women), trust the body fat number. If BMI reads \"normal\" but you carry little visible muscle and a waist that doesn't match your frame, check body fat before assuming you're in the clear.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can an athlete really have an \"obese\" BMI?",
+        answer:
+          "Yes. A 6'2\", 250-pound athlete with a 35.2-inch waist and 18-inch neck has a BMI of 32.1 (703 × 250 ÷ 74²) — inside the \"obese\" range of 30+ — while his tape-measured body fat is 12.1%, solidly in the \"athlete\" category (6-13% for men). This is common among football linemen, rugby forwards, and strength athletes: BMI counts their muscle mass as excess weight with no way to separate it from fat.",
+      },
+      {
+        question: "Does the same BMI vs. body fat mismatch happen to women?",
+        answer:
+          "Yes, with the women's formula. A 5'5\", 155-pound woman with a 27-inch waist, 36-inch hip, and 12.5-inch neck has a BMI of 25.8 (703 × 155 ÷ 65²) — just over the \"overweight\" line — while her tape-measured body fat is 22.5%, which sits in the \"fitness\" category (21-24% for women). Muscular women get misclassified by BMI the same way muscular men do.",
+      },
+      {
+        question: "Is the tape-measurement body fat method accurate enough to rely on?",
+        answer:
+          "It's a reasonable at-home estimate, but it's less precise than a DEXA scan or hydrostatic weighing, typically running a few percentage points off in either direction depending on where fat is distributed. That margin doesn't erase the pattern in this article: if the 14.2% reading were 3.5 points too low, the true figure would be 17.7%, still well under the 25% obese line for men. For tracking changes over time, use the same tape, the same spots, and the same time of day, and treat single readings as estimates rather than exact numbers.",
+      },
+    ],
+    relatedCalculators: [
+      { title: "BMI Calculator", url: "/health/bmi-calculator", icon: "⚖️" },
+      { title: "Body Fat Calculator", url: "/health/body-fat-calculator", icon: "📊" },
+      { title: "TDEE (Daily Energy Expenditure) Calculator", url: "/health/tdee-daily-energy-expenditure", icon: "💪" },
+    ],
+    seoTitle: "BMI Says Overweight But Body Fat Is Normal? Here's Why",
+    seoDescription:
+      "BMI says overweight but body fat is normal? A worked example shows BMI 29.0 (overweight) paired with 14.2% body fat (fitness level) — and why that happens.",
+  },
 ];
 
 // ---------------------------------------------------------------------------
