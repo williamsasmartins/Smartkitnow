@@ -5123,7 +5123,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "A 20x20 driveway poured 5 inches thick, a common step up from the 4-inch passenger-car minimum, needs 6.79 cubic yards of concrete — 306 bags of 80-lb mix — plus the 4-inch and 6-inch numbers for lighter or heavier loads.",
     category: "Home & Construction",
-    date: "2026-12-28",
+    date: "2026-12-29",
     author: "Smart Kit Now Editorial Team",
     readingMinutes: 6,
     intro:
@@ -5163,7 +5163,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Control Joints on a 20x20 Driveway: Why a Square Slab Needs a Grid",
         paragraphs: [
-          "Concrete shrinks as it cures, and control joints decide where it cracks instead of letting it crack on its own. Two limits apply. The first is thickness: spacing in feet should run no more than 2 to 3 times the slab's thickness in inches — 8 to 12 feet for a 4-inch slab, 10 to 15 feet for the 5-inch upgrade, or 12 to 18 feet for a 6-inch slab. The second is panel shape: a panel's length shouldn't exceed 1.5 times its width, which on a 20-foot-wide driveway allows up to 30 feet.",
+          "Concrete shrinks as it cures, and control joints decide where it cracks instead of letting it crack on its own. Two limits apply. The first is thickness: spacing in feet should run no more than 2 to 3 times the slab's thickness in inches — 8 to 12 feet for a 4-inch slab, 10 to 15 feet for the 5-inch upgrade, or 12 to 18 feet for a 6-inch slab — though the NRMCA recommends capping spacing at 15 feet whatever the thickness, so treat 15 feet as the ceiling. The second is panel shape: a panel's length shouldn't exceed 1.5 times its width, which on a 20-foot-wide driveway allows up to 30 feet.",
           "Both sides of this driveway are 20 feet, longer than the maximum joint spacing allowed at any of the three thicknesses above, so the slab needs a joint in each direction, not just one. A single joint would leave two 10-by-20-foot panels, which fail both limits: the 20-foot side is still longer than the maximum spacing, and each panel is twice as long as it is wide, past the 1.5 limit. Running a control joint down the middle in both directions instead — at the 10-foot midline — splits the 20x20 slab into four 10×10-foot quadrants with just 2 joints total, and 10-foot spacing stays within the maximum at all three thicknesses: 8 to 12 feet at 4 inches, 10 to 15 at 5 inches, and 12 to 18 at 6 inches. Tool the joints into the surface while the concrete is still workable, or saw-cut them 4 to 12 hours after finishing, to at least a quarter of the slab's depth — 1.25 inches on the 5-inch base case.",
         ],
       },
@@ -5200,6 +5200,23 @@ export const blogPosts: BlogPost[] = [
       yLabel: "Cubic yards",
       valueSuffix: " cu yd",
     },
+    sources: [
+      {
+        title: "QUIKRETE Concrete Mix (No. 1101) — product data sheet",
+        url: "https://www.quikrete.com/PDFs/DATA_SHEET-Concrete%20Mix%201101.pdf",
+        note: "Published bag yields: 0.30 cu ft for a 40-lb bag, 0.45 for 60-lb, 0.60 for 80-lb",
+      },
+      {
+        title: "NRMCA Concrete in Practice 6 — Joints in Concrete Slabs on Grade",
+        url: "https://dwf5xsckjwgax.cloudfront.net/general-uploads/CIP_6_Cracks_In_On_Grade_Slabs.pdf",
+        note: "Maximum joint spacing of 24 to 36 times slab thickness capped at 15 feet, panels no longer than 1.5 times their width, groove depth of at least a quarter of the slab thickness but never under 1 inch, and conventional saw cuts within 4 to 12 hours of finishing",
+      },
+      {
+        title: "How Thick Should a Concrete Driveway Be? — Concrete Network",
+        url: "https://www.concretenetwork.com/concrete/concrete_driveways/thickness.html",
+        note: "Common residential practice: 4 inches for vehicles of 3,000 to 6,000 lb, 5 to 6 inches for trucks and RVs, wire mesh under 5 inches and rebar at 5 inches and above",
+      },
+    ],
     seoTitle: "How Much Concrete for a 20x20 Driveway?",
     seoDescription:
       "How much concrete for a 20x20 driveway? You need 6.79 cubic yards (306 80-lb bags) at 5 inches thick, plus the 4-inch and 6-inch numbers and joint spacing.",
