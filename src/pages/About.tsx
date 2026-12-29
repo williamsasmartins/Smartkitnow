@@ -78,7 +78,7 @@ export default function About() {
               </p>
               <p>
                 Alongside the tools we publish <strong>120 smart-tip guides</strong>, a regularly updated
-                <strong> long-form blog</strong>, daily quotes and horoscopes, and <strong>73 browser games</strong>
+                <strong> long-form blog</strong>, daily quotes and horoscopes, and <strong>73 browser games</strong>{" "}
                 for when the math is done. Everything is free, works on mobile and desktop, and requires no account.
               </p>
               <ul className="list-disc pl-5 space-y-2">
