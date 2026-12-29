@@ -5117,6 +5117,110 @@ export const blogPosts: BlogPost[] = [
     seoDescription:
       "BMI says overweight but body fat is normal? A worked example shows BMI 29.0 (overweight) paired with 14.2% body fat (fitness level) — and why that happens.",
   },
+  {
+    slug: "how-much-concrete-for-a-20x20-driveway",
+    title: "How Much Concrete for a 20x20 Driveway?",
+    excerpt:
+      "A 20x20 driveway poured 5 inches thick, a common step up from the 4-inch passenger-car minimum, needs 6.79 cubic yards of concrete — 306 bags of 80-lb mix — plus the 4-inch and 6-inch numbers for lighter or heavier loads.",
+    category: "Home & Construction",
+    date: "2026-12-29",
+    author: "Smart Kit Now Editorial Team",
+    readingMinutes: 6,
+    intro:
+      "How much concrete for a 20x20 driveway? Poured 5 inches thick, a common step up from the 4-inch passenger-car minimum, a 20-foot by 20-foot slab needs 6.79 cubic yards of concrete — that's 306 bags of 80-lb mix, once you add the standard 10% waste allowance for spillage and an uneven sub-grade. Pour it at the 4-inch minimum instead and the number drops to 5.43 cubic yards (245 bags); pour it thicker, at 6 inches for trucks, RVs, or boat trailers, and it climbs to 8.15 cubic yards (367 bags). At any of those sizes, a 20x20 slab is big enough that ready-mix almost always beats bags on cost — and because both sides run 20 feet, it needs a control joint in each direction, not just one.",
+    sections: [
+      {
+        heading: "How Much Concrete for a 20x20 Driveway? The Volume Math",
+        paragraphs: [
+          "Concrete volume is length × width × thickness, with thickness converted to feet. A 20-foot by 20-foot driveway poured 5 inches thick comes to 20 × 20 × (5 ÷ 12) = 166.67 cubic feet of raw volume. Add the standard 10% waste allowance that covers uneven sub-grade, spillage, and form loss, and you get 166.67 × 1.10 = 183.33 cubic feet to actually order.",
+          "Convert to cubic yards by dividing by 27: 183.33 ÷ 27 = 6.79 cubic yards, which you'd order as 7. For bags, divide the 183.33 cubic feet by each bag's finished yield (Quikrete's published yields are 0.60 cubic feet for an 80-lb bag, 0.45 for a 60-lb bag, and 0.30 for a 40-lb bag) and round up: 306 bags of 80-lb mix, 408 bags of 60-lb, or 612 bags of 40-lb.",
+        ],
+      },
+      {
+        heading: "Bags vs. Ready-Mix for a 20x20 Driveway — Which Wins?",
+        paragraphs: [
+          "A 20x20 driveway is large enough that the question answers itself, unlike a small patio or a single sidewalk run where a short-load fee can erase ready-mix's advantage. Rounding 6.79 cubic yards up to a 7-yard order, at illustrative 2026 national ranges of $140–175 per cubic yard, ready-mix runs $980–1,225 delivered. The 306 bags of 80-lb mix needed for the same slab, at $5–6 a bag, run $1,530–1,836. Ready-mix saves roughly $305–856, and a 7-yard order clears most suppliers' minimums, which typically run 3 to 5 cubic yards but reach as high as 8 at some suppliers — worth checking, since even with a $50–150 short-load fee the 7-yard order still runs $1,030–1,375, at least $155 less than bags.",
+          "The labor gap is just as lopsided. Those 306 bags weigh 24,480 lbs — 12.24 tons — every pound of which has to be carried, opened, and mixed by hand or with a rented mixer, in batches small enough that the first batch can start setting before the last one is poured. A single truck delivers all 7 yards already mixed, so the crew can place and finish the slab in one continuous pour instead of racing a clock between wheelbarrow loads — ask your supplier how much unloading time is included, since many charge for waiting beyond it.",
+        ],
+        bullets: [
+          "306 bags of 80-lb mix: $1,530–1,836, plus 12.24 tons to carry and mix by hand",
+          "7 cubic yards of ready-mix, no short-load fee: $980–1,225",
+          "Ready-mix savings at this size: roughly $305–856",
+        ],
+      },
+      {
+        heading: "4 vs. 5 vs. 6 Inches: Matching Driveway Thickness to the Vehicles It Carries",
+        paragraphs: [
+          "Thickness is the decision that moves the number most. A 4-inch slab, the usual minimum for a driveway that only carries passenger cars, needs 5.43 cubic yards (245 bags of 80-lb mix) for a 20x20 footprint. Step up to 5 inches for extra margin, or because a heavier vehicle will use the driveway occasionally, and the requirement rises to 6.79 cubic yards (306 bags), a 25% increase that exactly matches the 25% increase in thickness, since volume scales linearly with every dimension. A 6-inch slab, built for trucks, RVs, or a boat trailer that regularly parks on it, needs 8.15 cubic yards (367 bags) — 50% more concrete than the 4-inch minimum.",
+          "Reinforcement usually scales with that same decision. Many contractors reinforce light-duty 4-inch slabs with 6x6 welded wire mesh, while 5-to-6-inch driveway slabs — especially ones carrying trucks or in climates with hard freeze-thaw cycles — more often get rebar on a grid instead, since mesh does little if it isn't held up on chairs during the pour and ends up at the bottom of the slab instead of mid-depth where it works. If you're unsure which your soil and vehicle mix calls for, size the concrete for 5 inches and ask a local contractor to confirm the reinforcement before the pour, since reinforcement is far cheaper to add before the truck arrives than after.",
+        ],
+        bullets: [
+          "4 in (passenger-car minimum): 5.43 cu yd, 245 bags of 80-lb mix",
+          "5 in (recommended upgrade): 6.79 cu yd, 306 bags — the base case above",
+          "6 in (trucks, RVs, trailers): 8.15 cu yd, 367 bags",
+        ],
+      },
+      {
+        heading: "Control Joints on a 20x20 Driveway: Why a Square Slab Needs a Grid",
+        paragraphs: [
+          "Concrete shrinks as it cures, and control joints decide where it cracks instead of letting it crack on its own. Two limits apply. The first is thickness: spacing in feet should run no more than 2 to 3 times the slab's thickness in inches — 8 to 12 feet for a 4-inch slab, 10 to 15 feet for the 5-inch upgrade, or 12 to 18 feet for a 6-inch slab — though the NRMCA recommends capping spacing at 15 feet whatever the thickness, so treat 15 feet as the ceiling. The second is panel shape: a panel's length shouldn't exceed 1.5 times its width, which on a 20-foot-wide driveway allows up to 30 feet.",
+          "Both sides of this driveway are 20 feet, longer than the maximum joint spacing allowed at any of the three thicknesses above, so the slab needs a joint in each direction, not just one. A single joint would leave two 10-by-20-foot panels, which fail both limits: the 20-foot side is still longer than the maximum spacing, and each panel is twice as long as it is wide, past the 1.5 limit. Running a control joint down the middle in both directions instead — at the 10-foot midline — splits the 20x20 slab into four 10×10-foot quadrants with just 2 joints total, and 10-foot spacing stays within the maximum at all three thicknesses: 8 to 12 feet at 4 inches, 10 to 15 at 5 inches, and 12 to 18 at 6 inches. Tool the joints into the surface while the concrete is still workable, or saw-cut them 4 to 12 hours after finishing, to at least a quarter of the slab's depth — 1.25 inches on the 5-inch base case.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How many bags of concrete do I need for a 20x20 driveway?",
+        answer:
+          "306 bags of 80-lb mix at a 5-inch driveway thickness, once you add the standard 10% waste allowance — that's 6.79 cubic yards of concrete, ordered as 7. At the 4-inch passenger-car minimum it drops to 245 bags (5.43 cubic yards); at a heavier 6-inch thickness for trucks or RVs it rises to 367 bags (8.15 cubic yards).",
+      },
+      {
+        question: "Is ready-mix cheaper than bags for a driveway this size?",
+        answer:
+          "Yes, usually by a wide margin. A 7-cubic-yard ready-mix order for a 20x20 driveway at 5 inches thick runs about $980–1,225 at illustrative 2026 rates, versus $1,530–1,836 for the 306 bags of 80-lb mix it would take instead — a savings of roughly $305–856. This order clears the typical 3-to-5-yard minimum. Some suppliers set it as high as 8 yards, but even with a $50–150 short-load fee, ready-mix would still cost less than bags.",
+      },
+      {
+        question: "How thick should a concrete driveway be?",
+        answer:
+          "Four inches is the usual minimum for a driveway that only carries passenger cars. Go to 5 inches for extra margin or occasional heavier vehicles, and 6 inches if trucks, RVs, or trailers will park on it regularly. Check your local code, and consider rebar instead of wire mesh on the thicker slabs.",
+      },
+    ],
+    relatedCalculators: [
+      { title: "Concrete Slab Volume Calculator", url: "/construction/concrete-slab-volume", icon: "🧱" },
+    ],
+    chart: {
+      type: "bar",
+      title: "Concrete needed for a 20x20 driveway by thickness",
+      caption: "Cubic yards of concrete needed for a 20-foot by 20-foot driveway at 4, 5, and 6 inches thick, including a 10% waste allowance: 5.43, 6.79, and 8.15 cubic yards.",
+      categories: ["4 in (car minimum)", "5 in (upgrade)", "6 in (trucks/RVs)"],
+      series: [
+        { name: "Cubic yards needed", values: [5.43, 6.79, 8.15] },
+      ],
+      xLabel: "Slab thickness",
+      yLabel: "Cubic yards",
+      valueSuffix: " cu yd",
+    },
+    sources: [
+      {
+        title: "QUIKRETE Concrete Mix (No. 1101) — product data sheet",
+        url: "https://www.quikrete.com/PDFs/DATA_SHEET-Concrete%20Mix%201101.pdf",
+        note: "Published bag yields: 0.30 cu ft for a 40-lb bag, 0.45 for 60-lb, 0.60 for 80-lb",
+      },
+      {
+        title: "NRMCA Concrete in Practice 6 — Joints in Concrete Slabs on Grade",
+        url: "https://dwf5xsckjwgax.cloudfront.net/general-uploads/CIP_6_Cracks_In_On_Grade_Slabs.pdf",
+        note: "Maximum joint spacing of 24 to 36 times slab thickness capped at 15 feet, panels no longer than 1.5 times their width, groove depth of at least a quarter of the slab thickness but never under 1 inch, and conventional saw cuts within 4 to 12 hours of finishing",
+      },
+      {
+        title: "How Thick Should a Concrete Driveway Be? — Concrete Network",
+        url: "https://www.concretenetwork.com/concrete/concrete_driveways/thickness.html",
+        note: "Common residential practice: 4 inches for vehicles of 3,000 to 6,000 lb, 5 to 6 inches for trucks and RVs, wire mesh under 5 inches and rebar at 5 inches and above",
+      },
+    ],
+    seoTitle: "How Much Concrete for a 20x20 Driveway?",
+    seoDescription:
+      "How much concrete for a 20x20 driveway? You need 6.79 cubic yards (306 80-lb bags) at 5 inches thick, plus the 4-inch and 6-inch numbers and joint spacing.",
+  },
 ];
 
 // ---------------------------------------------------------------------------
